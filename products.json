@@ -4,9 +4,9 @@
       "nome": "Escova De Limpeza 9 Em 1  Elétrica Giratória Com Cabo Alongador",
       "preco": "68,50",
       "preco_original": "180,26",
-      "desconto_pct": "62",
+      "desconto_pct": "",
       "nota": "4.8",
-      "avaliacoes": "8660",
+      "avaliacoes": "8,660",
       "url": "https://api.acheiessebagulho.com.br/r/4e9ca6d76c?url=https%3A%2F%2Fs.shopee.com.br%2FW8aFQhAe5&src=site",
       "url_afiliado": "https://s.shopee.com.br/W8aFQhAe5",
       "imagem": "https://raw.githubusercontent.com/leandrosoaresluz/achei-esse-bagulho/main/images/prod_4e9ca6d76c.jpg",
@@ -17992,6 +17992,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-11-28T20:07:17.177663",
+  "atualizado": "2026-11-28T20:07:24.710298",
   "_backfill_count": 25
 }
