@@ -1,6 +1,18 @@
 {
   "produtos": [
     {
+      "nome": "Papel de Parede Adesivo Texturizado Branco Moderno Para Sala Hall Sofisticado",
+      "preco": "14,90",
+      "preco_original": "29,80",
+      "desconto_pct": "50",
+      "nota": "4.4",
+      "avaliacoes": "1102",
+      "url": "https://api.acheiessebagulho.com.br/r/79c5976f54?url=https%3A%2F%2Fs.shopee.com.br%2F2qWWcd3Bqf&src=site",
+      "url_afiliado": "https://s.shopee.com.br/2qWWcd3Bqf",
+      "imagem": "https://raw.githubusercontent.com/leandrosoaresluz/achei-esse-bagulho/main/images/prod_79c5976f54.jpg",
+      "data": "2026-11-29"
+    },
+    {
       "nome": "kit 4 Batente de Porta Magnético com Base de Silicone, Kit 4 Peças | F…",
       "preco": "39,99",
       "preco_original": "",
@@ -18016,6 +18028,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-11-29T18:11:28.211428",
+  "atualizado": "2026-11-29T20:07:48.559500",
   "_backfill_count": 25
 }
