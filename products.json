@@ -1,6 +1,18 @@
 {
   "produtos": [
     {
+      "nome": "kit 4 Batente de Porta Magnético com Base de Silicone, Kit 4 Peças | Fixação sem Furos, Base Antiderrapante, Aço Inoxidável, Proteção de Paredes, Uso Residencial",
+      "preco": "39,99",
+      "preco_original": "",
+      "desconto_pct": "",
+      "nota": "5.0",
+      "avaliacoes": "5",
+      "url": "https://api.acheiessebagulho.com.br/r/cbfb82edea?url=https%3A%2F%2Fwww.amazon.com.br%2Fdp%2FB0HKYQ3KV7%3Ftag%3Dacheiessebagu-20&src=site",
+      "url_afiliado": "https://www.amazon.com.br/dp/B0HKYQ3KV7?tag=acheiessebagu-20",
+      "imagem": "https://raw.githubusercontent.com/leandrosoaresluz/achei-esse-bagulho/main/images/B0HKYQ3KV7.jpg",
+      "data": "2026-11-29"
+    },
+    {
       "nome": "Kit Pratos Quadrado para o Natal - Refeição e Sobremesa Final de Ano I…",
       "preco": "24,70",
       "preco_original": "65,00",
@@ -18004,6 +18016,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-11-29T12:07:42.682492",
+  "atualizado": "2026-11-29T18:11:19.921184",
   "_backfill_count": 25
 }
