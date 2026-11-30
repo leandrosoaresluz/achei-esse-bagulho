@@ -1,10 +1,10 @@
 {
   "produtos": [
     {
-      "nome": "Enfeite de Natal Kit até 5 Rolos de Papel Higiênico Decorativo Natalino",
+      "nome": "Enfeite de Natal Kit até 5 Rolos de Papel Higiênico Decorativo Natalin…",
       "preco": "26,90",
       "preco_original": "59,78",
-      "desconto_pct": "55",
+      "desconto_pct": "",
       "nota": "4.8",
       "avaliacoes": "594",
       "url": "https://api.acheiessebagulho.com.br/r/9505179a8a?url=https%3A%2F%2Fs.shopee.com.br%2F2LaG1iMHOC&src=site",
@@ -18040,6 +18040,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-11-30T12:07:48.580504",
+  "atualizado": "2026-11-30T12:07:56.571698",
   "_backfill_count": 25
 }
