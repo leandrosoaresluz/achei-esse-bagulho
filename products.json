@@ -1,6 +1,18 @@
 {
   "produtos": [
     {
+      "nome": "Projetor Natal Led Natalino 12 Cartão Desenhos Laser Espeto Jardim Flocos Festas Canhao de Luz",
+      "preco": "38,88",
+      "preco_original": "99,69",
+      "desconto_pct": "61",
+      "nota": "4.7",
+      "avaliacoes": "390",
+      "url": "https://api.acheiessebagulho.com.br/r/e11346ff58?url=https%3A%2F%2Fs.shopee.com.br%2F1BOH2fn1nP&src=site",
+      "url_afiliado": "https://s.shopee.com.br/1BOH2fn1nP",
+      "imagem": "https://raw.githubusercontent.com/leandrosoaresluz/achei-esse-bagulho/main/images/prod_e11346ff58.jpg",
+      "data": "2026-11-30"
+    },
+    {
       "nome": "A Biblioteca da Meia-Noite: 1",
       "preco": "29,90",
       "preco_original": "64,90",
@@ -18052,6 +18064,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-11-30T18:16:31.750718",
+  "atualizado": "2026-11-30T20:07:34.591197",
   "_backfill_count": 25
 }
