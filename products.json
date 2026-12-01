@@ -1,10 +1,10 @@
 {
   "produtos": [
     {
-      "nome": "Bicicleta Ergométrica Bike Spinning Bike Treino em Casa Academia Exercícios Cardio e Emagrecimento Design Confortável e Ajustável Vertical Silenciosa Ideal para Casa Linha Rhead Red High Premium",
+      "nome": "Bicicleta Ergométrica Bike Spinning Bike Treino em Casa Academia Exerc…",
       "preco": "427,40",
       "preco_original": "899,00",
-      "desconto_pct": "52",
+      "desconto_pct": "",
       "nota": "4.2",
       "avaliacoes": "940",
       "url": "https://api.acheiessebagulho.com.br/r/9f96a8cc8a?url=https%3A%2F%2Fwww.amazon.com.br%2Fdp%2FB0GG4WYRNM%3Ftag%3Dacheiessebagu-20&src=site",
@@ -18077,6 +18077,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-01T18:18:52.195954",
+  "atualizado": "2026-12-01T18:19:00.290838",
   "_backfill_count": 25
 }
