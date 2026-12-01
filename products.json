@@ -1,10 +1,10 @@
 {
   "produtos": [
     {
-      "nome": "Piscina Dobrável Sem Inflar Não Vaza Ar Piscina Resistente para Família Piscina para Quintal e Área Externa",
+      "nome": "Piscina Dobrável Sem Inflar Não Vaza Ar Piscina Resistente para Famíli…",
       "preco": "379,00",
       "preco_original": "861,36",
-      "desconto_pct": "56",
+      "desconto_pct": "",
       "nota": "4.9",
       "avaliacoes": "171",
       "url": "https://api.acheiessebagulho.com.br/r/ea116b2fd0?url=https%3A%2F%2Fs.shopee.com.br%2F8pnmxTFgXk&src=site",
@@ -18089,6 +18089,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-01T20:07:30.804614",
+  "atualizado": "2026-12-01T20:07:39.411053",
   "_backfill_count": 25
 }
