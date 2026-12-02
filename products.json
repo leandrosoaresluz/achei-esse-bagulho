@@ -1,6 +1,18 @@
 {
   "produtos": [
     {
+      "nome": "Tênis Under Armour Charged Endless",
+      "preco": "269,90",
+      "preco_original": "399,99",
+      "desconto_pct": "33",
+      "nota": "4.8",
+      "avaliacoes": "7",
+      "url": "https://api.acheiessebagulho.com.br/r/0975e9709f?url=https%3A%2F%2Fwww.amazon.com.br%2Fdp%2FB0HKYLTDGX%3Ftag%3Dacheiessebagu-20&src=site",
+      "url_afiliado": "https://www.amazon.com.br/dp/B0HKYLTDGX?tag=acheiessebagu-20",
+      "imagem": "https://raw.githubusercontent.com/leandrosoaresluz/achei-esse-bagulho/main/images/B0HKYLTDGX.jpg",
+      "data": "2026-12-02"
+    },
+    {
       "nome": "QCY Headset Gamer Sem Fio HEROAD GT2 RGB Bluetooth 6.0 2.4GHz THX 7.1 …",
       "preco": "238,99",
       "preco_original": "612,79",
@@ -18101,6 +18113,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-02T12:11:39.334010",
+  "atualizado": "2026-12-02T18:14:53.752822",
   "_backfill_count": 25
 }
