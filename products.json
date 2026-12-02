@@ -4,7 +4,7 @@
       "nome": "Tênis Under Armour Charged Endless",
       "preco": "269,90",
       "preco_original": "399,99",
-      "desconto_pct": "33",
+      "desconto_pct": "",
       "nota": "4.8",
       "avaliacoes": "7",
       "url": "https://api.acheiessebagulho.com.br/r/0975e9709f?url=https%3A%2F%2Fwww.amazon.com.br%2Fdp%2FB0HKYLTDGX%3Ftag%3Dacheiessebagu-20&src=site",
@@ -18113,6 +18113,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-02T18:14:53.752822",
+  "atualizado": "2026-12-02T18:15:01.360327",
   "_backfill_count": 25
 }
