@@ -1,10 +1,10 @@
 {
   "produtos": [
     {
-      "nome": "QCY Headset Gamer Sem Fio HEROAD GT2 RGB Bluetooth 6.0 2.4GHz THX 7.1 ENC Mic 127H Bateria PC PS5 Switch",
+      "nome": "QCY Headset Gamer Sem Fio HEROAD GT2 RGB Bluetooth 6.0 2.4GHz THX 7.1 …",
       "preco": "238,99",
       "preco_original": "612,79",
-      "desconto_pct": "61",
+      "desconto_pct": "",
       "nota": "4.9",
       "avaliacoes": "272",
       "url": "https://api.acheiessebagulho.com.br/r/4efaf5081f?url=https%3A%2F%2Fs.shopee.com.br%2F5fqmVEYm1j&src=site",
@@ -18101,6 +18101,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-02T12:11:30.940954",
+  "atualizado": "2026-12-02T12:11:39.334010",
   "_backfill_count": 25
 }
