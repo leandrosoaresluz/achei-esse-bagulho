@@ -1,10 +1,10 @@
 {
   "produtos": [
     {
-      "nome": "Lona Transparente Impermeável Reforçada  Cobertura para Portas e Terraços Garagem e Proteção de Hortas",
+      "nome": "Lona Transparente Impermeável Reforçada  Cobertura para Portas e Terra…",
       "preco": "169,00",
       "preco_original": "444,74",
-      "desconto_pct": "62",
+      "desconto_pct": "",
       "nota": "4.8",
       "avaliacoes": "15",
       "url": "https://api.acheiessebagulho.com.br/r/018cc6e405?url=https%3A%2F%2Fs.shopee.com.br%2F60Tem2VkVY&src=site",
@@ -18149,6 +18149,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-03T20:08:21.504300",
+  "atualizado": "2026-12-03T20:08:31.113208",
   "_backfill_count": 25
 }
