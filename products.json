@@ -1,6 +1,18 @@
 {
   "produtos": [
     {
+      "nome": "80x100 Binóculos Telescópio Monoscópio Portátil Monocular Mini Telescópio C/ Tripé e Suporte Para Celular Monocular",
+      "preco": "52,99",
+      "preco_original": "129,24",
+      "desconto_pct": "59",
+      "nota": "4.7",
+      "avaliacoes": "79",
+      "url": "https://api.acheiessebagulho.com.br/r/737815e010?url=https%3A%2F%2Fs.shopee.com.br%2F6q2nMSowk9&src=site",
+      "url_afiliado": "https://s.shopee.com.br/6q2nMSowk9",
+      "imagem": "https://raw.githubusercontent.com/leandrosoaresluz/achei-esse-bagulho/main/images/prod_737815e010.jpg",
+      "data": "2026-12-04"
+    },
+    {
       "nome": "Cera Capilar em Bastão Wax Stick 75g Antifrizz para Alinhar Fios Solto…",
       "preco": "19,90",
       "preco_original": "",
@@ -18173,6 +18185,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-04T18:11:50.175445",
+  "atualizado": "2026-12-04T20:08:15.768377",
   "_backfill_count": 25
 }
