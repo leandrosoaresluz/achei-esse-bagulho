@@ -1,6 +1,18 @@
 {
   "produtos": [
     {
+      "nome": "Banho de sol: Os 580 dias de Lula na prisão",
+      "preco": "79,90",
+      "preco_original": "",
+      "desconto_pct": "",
+      "nota": "4.8",
+      "avaliacoes": "312",
+      "url": "https://api.acheiessebagulho.com.br/r/feed6e5c68?url=https%3A%2F%2Fwww.amazon.com.br%2Fdp%2F8546908192%3Ftag%3Dacheiessebagu-20&src=site",
+      "url_afiliado": "https://www.amazon.com.br/dp/8546908192?tag=acheiessebagu-20",
+      "imagem": "https://raw.githubusercontent.com/leandrosoaresluz/achei-esse-bagulho/main/images/8546908192.jpg",
+      "data": "2026-12-05"
+    },
+    {
       "nome": "Mini Ventilador Climatizador Ar CondicionadoUmidificador Portátil USB …",
       "preco": "41,89",
       "preco_original": "85,49",
@@ -18197,6 +18209,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-05T12:10:02.673295",
+  "atualizado": "2026-12-05T18:09:35.666998",
   "_backfill_count": 25
 }
