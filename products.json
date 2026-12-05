@@ -1,12 +1,12 @@
 {
   "produtos": [
     {
-      "nome": "Mini Ventilador Climatizador Ar CondicionadoUmidificador Portátil USB Led Quarto Sala Escritório",
+      "nome": "Mini Ventilador Climatizador Ar CondicionadoUmidificador Portátil USB …",
       "preco": "41,89",
       "preco_original": "85,49",
-      "desconto_pct": "51",
+      "desconto_pct": "",
       "nota": "4.7",
-      "avaliacoes": "5064",
+      "avaliacoes": "5,064",
       "url": "https://api.acheiessebagulho.com.br/r/348833903f?url=https%3A%2F%2Fs.shopee.com.br%2F2gDCFdQnnn&src=site",
       "url_afiliado": "https://s.shopee.com.br/2gDCFdQnnn",
       "imagem": "https://raw.githubusercontent.com/leandrosoaresluz/achei-esse-bagulho/main/images/prod_348833903f.jpg",
@@ -18197,6 +18197,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-05T12:09:55.599802",
+  "atualizado": "2026-12-05T12:10:02.673295",
   "_backfill_count": 25
 }
