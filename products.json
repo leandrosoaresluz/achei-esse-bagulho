@@ -1,12 +1,12 @@
 {
   "produtos": [
     {
-      "nome": "Kit Body splash  Hidratante corporal e Esfoliante corpo Premium Presente para mulher",
+      "nome": "Kit Body splash  Hidratante corporal e Esfoliante corpo Premium Presen…",
       "preco": "39,89",
       "preco_original": "79,78",
-      "desconto_pct": "50",
+      "desconto_pct": "",
       "nota": "4.9",
-      "avaliacoes": "1524",
+      "avaliacoes": "1,524",
       "url": "https://api.acheiessebagulho.com.br/r/fe02ab999e?url=https%3A%2F%2Fs.shopee.com.br%2F2Vtr7s39ML&src=site",
       "url_afiliado": "https://s.shopee.com.br/2Vtr7s39ML",
       "imagem": "https://raw.githubusercontent.com/leandrosoaresluz/achei-esse-bagulho/main/images/prod_fe02ab999e.jpg",
@@ -18233,6 +18233,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-06T12:11:13.579358",
+  "atualizado": "2026-12-06T12:11:22.919275",
   "_backfill_count": 25
 }
