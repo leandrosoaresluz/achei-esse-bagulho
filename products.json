@@ -1,12 +1,12 @@
 {
   "produtos": [
     {
-      "nome": "Led De Papai Noel Luzes Subindo Escadas Bq E Rgb 1,70 Metro e 3,00 metros",
+      "nome": "Led De Papai Noel Luzes Subindo Escadas Bq E Rgb 1,70 Metro e 3,00 met…",
       "preco": "67,55",
       "preco_original": "135,10",
-      "desconto_pct": "50",
+      "desconto_pct": "",
       "nota": "4.7",
-      "avaliacoes": "2767",
+      "avaliacoes": "2,767",
       "url": "https://api.acheiessebagulho.com.br/r/287ae71742?url=https%3A%2F%2Fs.shopee.com.br%2F40ibzG87R1&src=site",
       "url_afiliado": "https://s.shopee.com.br/40ibzG87R1",
       "imagem": "https://raw.githubusercontent.com/leandrosoaresluz/achei-esse-bagulho/main/images/prod_287ae71742.jpg",
@@ -18257,6 +18257,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-06T20:07:28.683018",
+  "atualizado": "2026-12-06T20:07:39.000221",
   "_backfill_count": 25
 }
