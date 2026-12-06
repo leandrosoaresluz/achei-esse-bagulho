@@ -1,6 +1,18 @@
 {
   "produtos": [
     {
+      "nome": "Kit Body splash  Hidratante corporal e Esfoliante corpo Premium Presente para mulher",
+      "preco": "39,89",
+      "preco_original": "79,78",
+      "desconto_pct": "50",
+      "nota": "4.9",
+      "avaliacoes": "1524",
+      "url": "https://api.acheiessebagulho.com.br/r/fe02ab999e?url=https%3A%2F%2Fs.shopee.com.br%2F2Vtr7s39ML&src=site",
+      "url_afiliado": "https://s.shopee.com.br/2Vtr7s39ML",
+      "imagem": "https://raw.githubusercontent.com/leandrosoaresluz/achei-esse-bagulho/main/images/prod_fe02ab999e.jpg",
+      "data": "2026-12-06"
+    },
+    {
       "nome": "DLI Quadricóptero RC Profissional com Dual Câmeras Y3/Y3MAX/M3/M3MAX C…",
       "preco": "182,99",
       "preco_original": "494,57",
@@ -18221,6 +18233,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-05T20:08:33.724200",
+  "atualizado": "2026-12-06T12:11:13.579358",
   "_backfill_count": 25
 }
