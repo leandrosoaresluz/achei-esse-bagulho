@@ -1,6 +1,18 @@
 {
   "produtos": [
     {
+      "nome": "Kit Spray Capilar Meu liso + Spray Capilar efeito GLOSS MULTIFUNCIONAL  BANHO BRILHANTE 200ml cada",
+      "preco": "19,90",
+      "preco_original": "49,75",
+      "desconto_pct": "60",
+      "nota": "4.7",
+      "avaliacoes": "1027",
+      "url": "https://api.acheiessebagulho.com.br/r/b25a880d4b?url=https%3A%2F%2Fs.shopee.com.br%2F1BOUqNIMbZ&src=site",
+      "url_afiliado": "https://s.shopee.com.br/1BOUqNIMbZ",
+      "imagem": "https://raw.githubusercontent.com/leandrosoaresluz/achei-esse-bagulho/main/images/prod_b25a880d4b.jpg",
+      "data": "2026-12-07"
+    },
+    {
       "nome": "Led De Papai Noel Luzes Subindo Escadas Bq E Rgb 1,70 Metro e 3,00 met…",
       "preco": "67,55",
       "preco_original": "135,10",
@@ -18257,6 +18269,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-06T20:07:39.000221",
+  "atualizado": "2026-12-07T12:11:37.381951",
   "_backfill_count": 25
 }
