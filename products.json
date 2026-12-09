@@ -1,10 +1,10 @@
 {
   "produtos": [
     {
-      "nome": "【READY STOCK】Ventilador Flexível Pescoço Dobrável 360 , Direção Ajustável E Resfriamento Silencioso Para Dormitório/Via",
+      "nome": "【READY STOCK】Ventilador Flexível Pescoço Dobrável 360 , Direção Ajustá…",
       "preco": "34,99",
       "preco_original": "69,98",
-      "desconto_pct": "50",
+      "desconto_pct": "",
       "nota": "4.8",
       "avaliacoes": "19",
       "url": "https://api.acheiessebagulho.com.br/r/b07f08a467?url=https%3A%2F%2Fs.shopee.com.br%2F5VXUYeVHBY&src=site",
@@ -18343,6 +18343,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-09T20:07:33.878482",
+  "atualizado": "2026-12-09T20:07:44.362791",
   "_backfill_count": 25
 }
