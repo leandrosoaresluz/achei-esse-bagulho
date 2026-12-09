@@ -1,6 +1,18 @@
 {
   "produtos": [
     {
+      "nome": "Calibrador Compressor Bomba De Ar Portátil Digital Mini Com Lanterna LED para Encher Pneus de Carro, Moto, Bike, Bicicleta, Bola e Piscina Inflável",
+      "preco": "56,89",
+      "preco_original": "75,90",
+      "desconto_pct": "25",
+      "nota": "4.6",
+      "avaliacoes": "1932",
+      "url": "https://api.acheiessebagulho.com.br/r/4dfc555e35?url=https%3A%2F%2Fwww.amazon.com.br%2Fdp%2FB0FP9FF295%3Ftag%3Dacheiessebagu-20&src=site",
+      "url_afiliado": "https://www.amazon.com.br/dp/B0FP9FF295?tag=acheiessebagu-20",
+      "imagem": "https://raw.githubusercontent.com/leandrosoaresluz/achei-esse-bagulho/main/images/B0FP9FF295.jpg",
+      "data": "2026-12-09"
+    },
+    {
       "nome": "Cortina 300 Leds Branco Frio 8 Funções 3x2 Festa Evento 127/220V Cores…",
       "preco": "69,90",
       "preco_original": "",
@@ -6216,17 +6228,6 @@
       "avaliacoes": "1",
       "url": "https://www.amazon.com.br/dp/B0H1P6CKFK?tag=acheiessebagulho-20",
       "imagem": "https://raw.githubusercontent.com/leandrosoaresluz/achei-esse-bagulho/main/images/B0H1P6CKFK.jpg",
-      "data": "2026-06-03"
-    },
-    {
-      "nome": "Calibrador Compressor Bomba De Ar Portátil Digital Mini Com Lanterna LED para Encher Pneus de Carro, Moto, Bike, Bicicleta, Bola e Piscina Inflável",
-      "preco": "79,90",
-      "preco_original": "",
-      "desconto_pct": "",
-      "nota": "4.6",
-      "avaliacoes": "1084",
-      "url": "https://www.amazon.com.br/dp/B0FP9FF295?tag=acheiessebagulho-20",
-      "imagem": "https://raw.githubusercontent.com/leandrosoaresluz/achei-esse-bagulho/main/images/B0FP9FF295.jpg",
       "data": "2026-06-03"
     },
     {
@@ -16471,17 +16472,6 @@
       "data": "2026-08-04"
     },
     {
-      "nome": "Calibrador Compressor Bomba De Ar Portátil Digital Mini Com Lanterna L…",
-      "preco": "76,00",
-      "preco_original": "",
-      "desconto_pct": "",
-      "nota": "4.5",
-      "avaliacoes": "1,367",
-      "url": "https://www.amazon.com.br/dp/B0FP9FF295?tag=acheiessebagu-20",
-      "imagem": "https://raw.githubusercontent.com/leandrosoaresluz/achei-esse-bagulho/main/images/B0FP9FF295.jpg",
-      "data": "2026-08-04"
-    },
-    {
       "nome": "Pilsner Glass Happy Hour Stanley Foundry Black | 444ml",
       "preco": "189,00",
       "preco_original": "",
@@ -18341,6 +18331,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-09T12:04:08.026385",
+  "atualizado": "2026-12-09T18:13:04.221022",
   "_backfill_count": 25
 }
