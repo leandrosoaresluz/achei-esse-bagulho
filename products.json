@@ -1,12 +1,12 @@
 {
   "produtos": [
     {
-      "nome": "24 Peças Talheres Individuais Faca Garfo Colher Sobremesa Inox Dourado Para Cozinha",
+      "nome": "24 Peças Talheres Individuais Faca Garfo Colher Sobremesa Inox Dourado…",
       "preco": "42,99",
       "preco_original": "79,61",
-      "desconto_pct": "46",
+      "desconto_pct": "",
       "nota": "4.9",
-      "avaliacoes": "3132",
+      "avaliacoes": "3,132",
       "url": "https://api.acheiessebagulho.com.br/r/63c8738124?url=https%3A%2F%2Fs.shopee.com.br%2Fqlk3Hrx1G&src=site",
       "url_afiliado": "https://s.shopee.com.br/qlk3Hrx1G",
       "imagem": "https://raw.githubusercontent.com/leandrosoaresluz/achei-esse-bagulho/main/images/prod_63c8738124.jpg",
@@ -18403,6 +18403,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-10T20:09:20.587832",
+  "atualizado": "2026-12-10T20:09:31.929603",
   "_backfill_count": 25
 }
