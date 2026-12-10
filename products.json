@@ -1,6 +1,18 @@
 {
   "produtos": [
     {
+      "nome": "Kit 4 Cuecas Boxer Mash Cotton 110.15 Masculino",
+      "preco": "63,90",
+      "preco_original": "109,90",
+      "desconto_pct": "42",
+      "nota": "4.7",
+      "avaliacoes": "1509",
+      "url": "https://api.acheiessebagulho.com.br/r/1f86027d19?url=https%3A%2F%2Fwww.amazon.com.br%2Fdp%2FB085JLW7DF%3Ftag%3Dacheiessebagu-20&src=site",
+      "url_afiliado": "https://www.amazon.com.br/dp/B085JLW7DF?tag=acheiessebagu-20",
+      "imagem": "https://raw.githubusercontent.com/leandrosoaresluz/achei-esse-bagulho/main/images/B085JLW7DF.jpg",
+      "data": "2026-12-10"
+    },
+    {
       "nome": "MousePad Grande Rosa Desk Pad Couro Gamer Office",
       "preco": "20,89",
       "preco_original": "41,78",
@@ -18367,6 +18379,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-10T12:11:04.014745",
+  "atualizado": "2026-12-10T15:02:03.876955",
   "_backfill_count": 25
 }
