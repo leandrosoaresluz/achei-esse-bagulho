@@ -1,6 +1,18 @@
 {
   "produtos": [
     {
+      "nome": "Cafeteira Portátil 3 em 1 Expresso Elétrica Recarregável para Cápsulas e Café Moído Compacta e Prática",
+      "preco": "158,99",
+      "preco_original": "496,84",
+      "desconto_pct": "68",
+      "nota": "4.5",
+      "avaliacoes": "179",
+      "url": "https://api.acheiessebagulho.com.br/r/7c8414e51c?url=https%3A%2F%2Fs.shopee.com.br%2F6VQ7rcdj4O&src=site",
+      "url_afiliado": "https://s.shopee.com.br/6VQ7rcdj4O",
+      "imagem": "https://raw.githubusercontent.com/leandrosoaresluz/achei-esse-bagulho/main/images/prod_7c8414e51c.jpg",
+      "data": "2026-12-11"
+    },
+    {
       "nome": "Kit Toalhas de Banho Estampada Grande 140x70cm Felpuda Macia Alta Qualidade Bordada Sortida",
       "preco": "39,99",
       "preco_original": "74,06",
@@ -18427,6 +18439,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-11T11:39:08.257144",
+  "atualizado": "2026-12-11T12:09:23.910971",
   "_backfill_count": 25
 }
