@@ -1,10 +1,10 @@
 {
   "produtos": [
     {
-      "nome": "Cafeteira Portátil 3 em 1 Expresso Elétrica Recarregável para Cápsulas e Café Moído Compacta e Prática",
+      "nome": "Cafeteira Portátil 3 em 1 Expresso Elétrica Recarregável para Cápsulas…",
       "preco": "158,99",
       "preco_original": "496,84",
-      "desconto_pct": "68",
+      "desconto_pct": "",
       "nota": "4.5",
       "avaliacoes": "179",
       "url": "https://api.acheiessebagulho.com.br/r/7c8414e51c?url=https%3A%2F%2Fs.shopee.com.br%2F6VQ7rcdj4O&src=site",
@@ -18439,6 +18439,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-11T12:09:23.910971",
+  "atualizado": "2026-12-11T12:09:32.190252",
   "_backfill_count": 25
 }
