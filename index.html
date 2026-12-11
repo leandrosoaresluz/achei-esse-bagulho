@@ -271,6 +271,24 @@
     }
     .card-btn:active { opacity: .8; }
 
+    /* [PATCH_SITE_DESCONTO] desconto real em destaque */
+    .card-media { position: relative; }
+    .card.tem-desc { border-color: rgba(232,123,53,.55); }
+    .selo-desc {
+      position: absolute; top: 8px; left: 8px; z-index: 1;
+      background: #e63946; color: #fff;
+      font-family: 'Bebas Neue', sans-serif; font-size: 1.05rem; letter-spacing: .5px;
+      padding: 3px 8px 1px; border-radius: 6px;
+      box-shadow: 0 2px 6px rgba(0,0,0,.25);
+    }
+    .hero-media { position: relative; }
+    .hero-media .selo-desc { top: 10px; left: 10px; font-size: 1.3rem; padding: 4px 10px 2px; }
+    .preco-de {
+      font-size: .72rem; color: var(--muted, #9aa0b4);
+      text-decoration: line-through; line-height: 1;
+    }
+    .hero-box .preco-de { font-size: .85rem; margin-bottom: 2px; }
+
     /* ── Infinite scroll sentinel ── */
     #sentinel {
       height: 1px;
@@ -525,19 +543,34 @@
     let carregando = false;
     let acabou = false;
 
+    // [PATCH_SITE_DESCONTO] desconto real (recalculado de preco/preco_original)
+    function _num(s) {
+      const v = parseFloat(String(s == null ? '' : s).replace(/[^\d,.-]/g, '').replace(/\./g, '').replace(',', '.'));
+      return isFinite(v) ? v : 0;
+    }
+    function infoDesconto(p) {
+      const preco = _num(p.preco), orig = _num(p.preco_original);
+      if (!preco || !orig || orig <= preco) return null;
+      const pct = Math.round((1 - preco / orig) * 100);
+      if (pct < 5 || pct > 90) return null;
+      return { pct, de: p.preco_original };
+    }
+
     function criarCard(p, delay) {
       const img = p.imagem
         ? `<img class="card-img" src="${p.imagem}" alt="" loading="lazy"
              onerror="this.outerHTML='<div class=card-img-placeholder>🛍️</div>'">`
         : '<div class="card-img-placeholder">🛍️</div>';
 
+      const d = infoDesconto(p);  // [PATCH_SITE_DESCONTO]
       const div = document.createElement('div');
-      div.className = 'card';
+      div.className = d ? 'card tem-desc' : 'card';
       div.style.animationDelay = delay + 's';
       div.innerHTML = `
-        ${img}
+        <div class="card-media">${d ? `<span class="selo-desc">-${d.pct}%</span>` : ''}${img}</div>
         <div class="card-body">
           <div class="card-name">${p.nome}</div>
+          ${d ? `<div class="preco-de">de R$ ${d.de}</div>` : ''}
           ${p.preco ? `<div class="card-price">R$ ${p.preco}</div>` : ''}
           <a href="${p.url}" class="card-btn" target="_blank" rel="noopener">Comprar</a>
         </div>`;
@@ -663,9 +696,10 @@
       hero.innerHTML = `
         <div class="hero-box">
           <div class="hero-tag">🎬 Achado do último vídeo</div>
-          ${img}
+          <div class="hero-media">${infoDesconto(p) ? `<span class="selo-desc">-${infoDesconto(p).pct}%</span>` : ''}${img}</div>
           <div class="hero-body">
             <div class="hero-name">${esc(p.nome)}</div>
+            ${infoDesconto(p) ? `<div class="preco-de">de R$ ${esc(infoDesconto(p).de)}</div>` : ''}
             ${p.preco ? `<div class="hero-price">R$ ${esc(p.preco)}</div>` : ''}
             <a href="${esc(String(p.url).replace(/([?&])src=site(?=&|$)/, '$1src=site_hero'))}" class="hero-btn" target="_blank" rel="noopener">Ver na loja →</a>
           </div>
