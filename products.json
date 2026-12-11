@@ -1,10 +1,10 @@
 {
   "produtos": [
     {
-      "nome": "Amazon Fire TV Stick 4K (modelo mais recente), streaming em 4K simplificado, novo controle remoto Fire TV, todos os seus aplicativos em um só lugar, encontre séries e filmes rapidamente com Alexa+",
+      "nome": "Amazon Fire TV Stick 4K (modelo mais recente), streaming em 4K simplif…",
       "preco": "350,10",
       "preco_original": "579,00",
-      "desconto_pct": "40",
+      "desconto_pct": "",
       "nota": "4.1",
       "avaliacoes": "197",
       "url": "https://api.acheiessebagulho.com.br/r/4025945830?url=https%3A%2F%2Fwww.amazon.com.br%2Fdp%2FB0GSGYB632%3Ftag%3Dacheiessebagu-20&src=site",
@@ -11229,6 +11229,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-11T18:13:51.746587",
+  "atualizado": "2026-12-11T18:13:59.804098",
   "_backfill_count": 25
 }
