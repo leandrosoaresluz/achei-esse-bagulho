@@ -4,9 +4,9 @@
       "nome": "Papel Seda Branco 25x35 - 100 Folhas, Promoção, Embrulho, Presente",
       "preco": "12,89",
       "preco_original": "16,96",
-      "desconto_pct": "24",
+      "desconto_pct": "",
       "nota": "4.9",
-      "avaliacoes": "2390",
+      "avaliacoes": "2,390",
       "url": "https://api.acheiessebagulho.com.br/r/e04224a9b3?url=https%3A%2F%2Fs.shopee.com.br%2F4LLesXhbue&src=site",
       "url_afiliado": "https://s.shopee.com.br/4LLesXhbue",
       "imagem": "https://raw.githubusercontent.com/leandrosoaresluz/achei-esse-bagulho/main/images/prod_e04224a9b3.jpg",
@@ -11277,6 +11277,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-12T12:09:46.470224",
+  "atualizado": "2026-12-12T12:09:53.930315",
   "_backfill_count": 25
 }
