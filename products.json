@@ -1,6 +1,18 @@
 {
   "produtos": [
     {
+      "nome": "Whey Protein Isolado Iso Blend Complex 2Kg - XPro Nutrition",
+      "preco": "96,71",
+      "preco_original": "201,48",
+      "desconto_pct": "52",
+      "nota": "4.8",
+      "avaliacoes": "2058",
+      "url": "https://api.acheiessebagulho.com.br/r/9cb432cb1c?url=https%3A%2F%2Fs.shopee.com.br%2F3g5ycHzJ4H&src=site",
+      "url_afiliado": "https://s.shopee.com.br/3g5ycHzJ4H",
+      "imagem": "https://raw.githubusercontent.com/leandrosoaresluz/achei-esse-bagulho/main/images/prod_9cb432cb1c.jpg",
+      "data": "2026-12-12"
+    },
+    {
       "nome": "Garrafa Térmica Inox Parede Dupla Matterhorn 591ml Azul Mônaco Contigo",
       "preco": "49,90",
       "preco_original": "109,90",
@@ -11301,6 +11313,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-12T18:11:29.145670",
+  "atualizado": "2026-12-12T20:10:19.981782",
   "_backfill_count": 25
 }
