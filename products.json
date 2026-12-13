@@ -1,6 +1,18 @@
 {
   "produtos": [
     {
+      "nome": "Depilador Aparador Feminino Intimo remoção de pelos Elétrico 4 em 1 Sem fio Indolor mulheres",
+      "preco": "35,88",
+      "preco_original": "89,70",
+      "desconto_pct": "60",
+      "nota": "4.8",
+      "avaliacoes": "5658",
+      "url": "https://api.acheiessebagulho.com.br/r/cfee7eb30e?url=https%3A%2F%2Fs.shopee.com.br%2F5qAU3lX0ja&src=site",
+      "url_afiliado": "https://s.shopee.com.br/5qAU3lX0ja",
+      "imagem": "https://raw.githubusercontent.com/leandrosoaresluz/achei-esse-bagulho/main/images/prod_cfee7eb30e.jpg",
+      "data": "2026-12-13"
+    },
+    {
       "nome": "Shorts Folgado Soft Lux Mulher adidas",
       "preco": "169,99",
       "preco_original": "299,99",
@@ -11215,6 +11227,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-13T04:10:07.656562",
+  "atualizado": "2026-12-13T09:00:58.626342",
   "_backfill_count": 25
 }
