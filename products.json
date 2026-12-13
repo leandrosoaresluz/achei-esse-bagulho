@@ -1,6 +1,18 @@
 {
   "produtos": [
     {
+      "nome": "Inova fone de ouvido bluetooth sem fio Ows Com BT6.0 Condução Óssea/Compacto e Leve/Resistente a Água/Tipo-C",
+      "preco": "76,99",
+      "preco_original": "197,41",
+      "desconto_pct": "61",
+      "nota": "4.9",
+      "avaliacoes": "207",
+      "url": "https://api.acheiessebagulho.com.br/r/b1075bfb3b?url=https%3A%2F%2Fs.shopee.com.br%2F3LT9HbGebb&src=site",
+      "url_afiliado": "https://s.shopee.com.br/3LT9HbGebb",
+      "imagem": "https://raw.githubusercontent.com/leandrosoaresluz/achei-esse-bagulho/main/images/prod_b1075bfb3b.jpg",
+      "data": "2026-12-13"
+    },
+    {
       "nome": "Depilador Aparador Feminino Intimo remoção de pelos Elétrico 4 em 1 Sem fio Indolor mulheres",
       "preco": "35,88",
       "preco_original": "89,70",
@@ -11227,6 +11239,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-13T09:00:58.626342",
+  "atualizado": "2026-12-13T12:11:02.390490",
   "_backfill_count": 25
 }
