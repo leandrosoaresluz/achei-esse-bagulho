@@ -1,6 +1,18 @@
 {
   "produtos": [
     {
+      "nome": "Shorts Folgado Soft Lux Mulher adidas",
+      "preco": "169,99",
+      "preco_original": "299,99",
+      "desconto_pct": "43",
+      "nota": "",
+      "avaliacoes": "",
+      "url": "https://api.acheiessebagulho.com.br/r/e1f50bdf7e?url=https%3A%2F%2Fwww.awin1.com%2Fpclick.php%3Fp%3D47023144280%26a%3D2937599%26m%3D79926&src=site",
+      "url_afiliado": "https://www.awin1.com/pclick.php?p=47023144280&a=2937599&m=79926",
+      "imagem": "https://raw.githubusercontent.com/leandrosoaresluz/achei-esse-bagulho/main/images/prod_e1f50bdf7e.jpg",
+      "data": "2026-12-12"
+    },
+    {
       "nome": "Whey Protein Isolado Iso Blend Complex 2Kg - XPro Nutrition",
       "preco": "96,71",
       "preco_original": "201,48",
@@ -11313,6 +11325,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-12T20:10:28.171180",
+  "atualizado": "2026-12-12T22:00:57.956000",
   "_backfill_count": 25
 }
