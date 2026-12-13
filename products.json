@@ -1,6 +1,18 @@
 {
   "produtos": [
     {
+      "nome": "Air Fryer Family Oven Fry II Elgin 12L 4 em 1 Painel Digital 10 Funções e Assadeira Tipo Cesto 110V",
+      "preco": "303,05",
+      "preco_original": "619,99",
+      "desconto_pct": "51",
+      "nota": "",
+      "avaliacoes": "33672",
+      "url": "https://api.acheiessebagulho.com.br/r/1fd6aeccfe?url=https%3A%2F%2Fwww.amazon.com.br%2Fdp%2FB0HPR2P96P%3Ftag%3Dacheiessebagu-20&src=site",
+      "url_afiliado": "https://www.amazon.com.br/dp/B0HPR2P96P?tag=acheiessebagu-20",
+      "imagem": "https://raw.githubusercontent.com/leandrosoaresluz/achei-esse-bagulho/main/images/B0HPR2P96P.jpg",
+      "data": "2026-12-13"
+    },
+    {
       "nome": "Inova fone de ouvido bluetooth sem fio Ows Com BT6.0 Condução Óssea/Co…",
       "preco": "76,99",
       "preco_original": "197,41",
@@ -11239,6 +11251,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-13T12:11:10.836772",
+  "atualizado": "2026-12-13T15:02:06.479779",
   "_backfill_count": 25
 }
