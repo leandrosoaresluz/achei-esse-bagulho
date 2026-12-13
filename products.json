@@ -4,9 +4,9 @@
       "nome": "Downy Amaciante Concentrado Lirios Do Campo 3L Rende 12L",
       "preco": "41,95",
       "preco_original": "75,61",
-      "desconto_pct": "45",
+      "desconto_pct": "",
       "nota": "4.9",
-      "avaliacoes": "20031",
+      "avaliacoes": "20,031",
       "url": "https://api.acheiessebagulho.com.br/r/3bf1acb172?url=https%3A%2F%2Fwww.amazon.com.br%2Fdp%2FB08FD2YL1G%3Ftag%3Dacheiessebagu-20&src=site",
       "url_afiliado": "https://www.amazon.com.br/dp/B08FD2YL1G?tag=acheiessebagu-20",
       "imagem": "https://raw.githubusercontent.com/leandrosoaresluz/achei-esse-bagulho/main/images/B08FD2YL1G.jpg",
@@ -11263,6 +11263,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-13T18:19:34.660748",
+  "atualizado": "2026-12-13T18:19:44.607333",
   "_backfill_count": 25
 }
