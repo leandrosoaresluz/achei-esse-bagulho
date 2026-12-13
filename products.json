@@ -1,10 +1,10 @@
 {
   "produtos": [
     {
-      "nome": "Kit 2 Pares Sapatilha Infantil Menina Boneca Confortável Festa Batizado Daminha Escola Feminina 20 ao 34",
+      "nome": "Kit 2 Pares Sapatilha Infantil Menina Boneca Confortável Festa Batizad…",
       "preco": "49,90",
       "preco_original": "99,80",
-      "desconto_pct": "50",
+      "desconto_pct": "",
       "nota": "4.9",
       "avaliacoes": "670",
       "url": "https://api.acheiessebagulho.com.br/r/9d2530aa6a?url=https%3A%2F%2Fs.shopee.com.br%2F5AunzvBtvO&src=site",
@@ -11275,6 +11275,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-13T20:09:06.914614",
+  "atualizado": "2026-12-13T20:09:14.908253",
   "_backfill_count": 25
 }
