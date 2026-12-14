@@ -1,6 +1,18 @@
 {
   "produtos": [
     {
+      "nome": "Tela de proteção para cachorro ou bebê cerca para interior de casa -PROMOÇÃO! ENVIO IMEDIATO!!!",
+      "preco": "37,90",
+      "preco_original": "114,85",
+      "desconto_pct": "67",
+      "nota": "4.7",
+      "avaliacoes": "3282",
+      "url": "https://api.acheiessebagulho.com.br/r/e759f181ca?url=https%3A%2F%2Fs.shopee.com.br%2F9AQxctV3zG&src=site",
+      "url_afiliado": "https://s.shopee.com.br/9AQxctV3zG",
+      "imagem": "https://raw.githubusercontent.com/leandrosoaresluz/achei-esse-bagulho/main/images/prod_e759f181ca.jpg",
+      "data": "2026-12-14"
+    },
+    {
       "nome": "Kit 4 Capas de Almofada Decorativa Linho 40x40 Zíper Rústica Toque Macio Sofá Sala Quarto Decoração",
       "preco": "39,91",
       "preco_original": "70,02",
@@ -11287,6 +11299,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-13T22:00:45.868974",
+  "atualizado": "2026-12-14T09:02:36.889944",
   "_backfill_count": 25
 }
