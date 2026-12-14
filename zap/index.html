@@ -16,30 +16,55 @@
        display:flex;flex-direction:column;align-items:center;padding:36px 16px 40px}
   .logo{width:120px;border-radius:24px;margin-bottom:14px;box-shadow:0 8px 32px rgba(249,115,22,.25)}
   h1{font-size:1.25rem;font-weight:800;text-align:center;margin-bottom:6px}
-  .sub{color:#8888aa;font-size:.9rem;text-align:center;margin-bottom:26px}
-  .op{display:flex;align-items:center;gap:14px;width:100%;max-width:420px;text-decoration:none;
-      color:#0b1f12;background:#25D366;border-radius:14px;padding:16px 18px;margin-bottom:12px;
-      box-shadow:0 4px 20px rgba(37,211,102,.3);transition:transform .15s,opacity .2s}
-  .op.canal{background:#1a1a2e;color:#f0f0f0;border:2px solid #25D366;box-shadow:none}
+  .sub{color:#8888aa;font-size:.9rem;text-align:center;margin-bottom:22px;max-width:420px;line-height:1.4}
+
+  /* [ZAP_CANAL_PRINCIPAL] Canal = botão principal */
+  .op{position:relative;display:flex;align-items:center;gap:14px;width:100%;max-width:420px;
+      text-decoration:none;color:#0b1f12;background:#25D366;border-radius:16px;padding:20px 18px;
+      box-shadow:0 6px 26px rgba(37,211,102,.35);transition:transform .15s,opacity .2s}
   .op:active{transform:scale(.98);opacity:.9}
-  .op .ic{font-size:1.8rem;flex-shrink:0}
-  .op b{display:block;font-size:1.05rem;font-weight:800}
-  .op span{display:block;font-size:.82rem;opacity:.85;margin-top:3px;line-height:1.35}
-  .rod{color:#8888aa;font-size:.75rem;text-align:center;margin-top:18px;max-width:420px;line-height:1.5}
+  .op .ic{font-size:2rem;flex-shrink:0}
+  .op b{display:block;font-size:1.15rem;font-weight:800}
+  .op span{display:block;font-size:.85rem;opacity:.9;margin-top:4px;line-height:1.35}
+  .selo{position:absolute;top:-10px;right:14px;background:#f97316;color:#fff;font-size:.7rem;
+        font-weight:800;letter-spacing:.04em;padding:4px 10px;border-radius:999px;text-transform:uppercase}
+  .lista{width:100%;max-width:420px;margin:14px 0 0;padding:0 4px;list-style:none;color:#b8b8d0;font-size:.85rem;line-height:1.7}
+  .lista li::before{content:"✓ ";color:#25D366;font-weight:800}
+
+  /* Comunidade = opção secundária */
+  .sec{display:block;width:100%;max-width:420px;margin-top:26px;text-align:center;text-decoration:none;
+       color:#b8b8d0;border:1px solid #2a2a44;border-radius:12px;padding:12px 14px;font-size:.88rem;line-height:1.4}
+  .sec b{color:#f0f0f0;font-weight:600}
+  .sec:active{opacity:.8}
+
+  .rod{color:#8888aa;font-size:.75rem;text-align:center;margin-top:22px;max-width:420px;line-height:1.5}
 </style>
 <script>
-/* [rastreio_zap] conta a visita na página de escolha */
-(function () {
+/* [ZAP_ORIGEM] de qual rede veio a visita: /zap/?o=ig | yt | fb | tt ...
+   Sem ?o= o comportamento é o mesmo de antes (src=zap). */
+var ORIGEM = (function () {
   try {
-    fetch("https://api.acheiessebagulho.com.br/r/zap?src=zap&url=" +
+    var o = (new URLSearchParams(location.search).get("o") || "").toLowerCase();
+    return /^[a-z0-9]{1,10}$/.test(o) ? o : "";
+  } catch (e) { return ""; }
+})();
+
+/* [rastreio_zap] conta a visita na página de escolha (zap ou zap_ig/zap_yt/zap_fb) */
+(function () {
+  var src = ORIGEM ? "zap_" + ORIGEM : "zap";
+  try {
+    fetch("https://api.acheiessebagulho.com.br/r/" + src + "?src=" + src + "&url=" +
           encodeURIComponent("https://acheiessebagulho.com.br/zap/"),
           { mode: "no-cors", keepalive: true, credentials: "omit" });
   } catch (e) {}
 })();
-/* conta qual opção foi escolhida e segue pro WhatsApp */
+
+/* conta qual opção foi escolhida e segue pro WhatsApp
+   (mantém zap_canal / zap_comunidade; a origem vai só como parâmetro extra) */
 function ir(src, destino) {
   try {
     fetch("https://api.acheiessebagulho.com.br/r/" + src + "?src=" + src +
+          (ORIGEM ? "&o=" + ORIGEM : "") +
           "&url=" + encodeURIComponent(destino),
           { mode: "no-cors", keepalive: true, credentials: "omit" });
   } catch (e) {}
@@ -51,21 +76,26 @@ function ir(src, destino) {
 <body>
   <img src="/logo_ambos2.PNG" alt="Achei Esse Bagulho" class="logo">
   <h1>Achados no seu WhatsApp 🔥</h1>
-  <p class="sub">Escolha como prefere receber:</p>
+  <p class="sub">Ofertas e achados da Shopee todo dia, direto no seu WhatsApp.</p>
 
-  <a class="op" href="https://chat.whatsapp.com/GOr02Ru7WEH80Gprbm4ICS"
-     onclick="return ir('zap_comunidade', this.href)">
-    <div class="ic">💬</div>
-    <div><b>Comunidade</b><span>As ofertas chegam como mensagem, junto das suas conversas</span></div>
-  </a>
-
-  <a class="op canal" href="https://whatsapp.com/channel/0029VbE9QGFGk1G1Zlmznw3U"
+  <a class="op" href="https://whatsapp.com/channel/0029VbE9QGFGk1G1Zlmznw3U"
      onclick="return ir('zap_canal', this.href)">
+    <div class="selo">Recomendado</div>
     <div class="ic">📢</div>
-    <div><b>Canal</b><span>As ofertas ficam na aba Atualizações, sem notificação de grupo</span></div>
+    <div><b>Entrar no Canal</b><span>Um toque e pronto. As ofertas ficam na aba Atualizações</span></div>
   </a>
 
-  <p class="rod">Seu número não aparece pra ninguém no canal.<br>
-  Links de afiliado: você paga o mesmo preço e apoia o canal 🙏</p>
+  <ul class="lista">
+    <li>Seu número fica oculto, ninguém vê</li>
+    <li>Sem conversa de grupo, sem barulho</li>
+    <li>Sai quando quiser</li>
+  </ul>
+
+  <a class="sec" href="https://chat.whatsapp.com/GOr02Ru7WEH80Gprbm4ICS"
+     onclick="return ir('zap_comunidade', this.href)">
+    Prefere receber como mensagem? <b>Entrar na Comunidade</b>
+  </a>
+
+  <p class="rod">Links de afiliado: você paga o mesmo preço e apoia o canal 🙏</p>
 </body>
 </html>
