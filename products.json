@@ -1,6 +1,18 @@
 {
   "produtos": [
     {
+      "nome": "Kit 4 Capas de Almofada Decorativa Linho 40x40 Zíper Rústica Toque Macio Sofá Sala Quarto Decoração",
+      "preco": "39,91",
+      "preco_original": "70,02",
+      "desconto_pct": "43",
+      "nota": "4.9",
+      "avaliacoes": "2978",
+      "url": "https://api.acheiessebagulho.com.br/r/7b23e3b349?url=https%3A%2F%2Fs.shopee.com.br%2F9fNDUL26FP&src=site",
+      "url_afiliado": "https://s.shopee.com.br/9fNDUL26FP",
+      "imagem": "https://raw.githubusercontent.com/leandrosoaresluz/achei-esse-bagulho/main/images/prod_7b23e3b349.jpg",
+      "data": "2026-12-13"
+    },
+    {
       "nome": "Kit 2 Pares Sapatilha Infantil Menina Boneca Confortável Festa Batizad…",
       "preco": "49,90",
       "preco_original": "99,80",
@@ -11275,6 +11287,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-13T20:09:14.908253",
+  "atualizado": "2026-12-13T22:00:45.868974",
   "_backfill_count": 25
 }
