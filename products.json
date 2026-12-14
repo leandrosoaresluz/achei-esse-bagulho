@@ -1,6 +1,18 @@
 {
   "produtos": [
     {
+      "nome": "Carregador Portátil Mini Power Bank 10000mAh Com 02 Saídas Tipo-C / Lightning",
+      "preco": "31,99",
+      "preco_original": "58,16",
+      "desconto_pct": "45",
+      "nota": "4.6",
+      "avaliacoes": "2626",
+      "url": "https://api.acheiessebagulho.com.br/r/be383bed4c?url=https%3A%2F%2Fs.shopee.com.br%2F3g61TPOjgW&src=site",
+      "url_afiliado": "https://s.shopee.com.br/3g61TPOjgW",
+      "imagem": "https://raw.githubusercontent.com/leandrosoaresluz/achei-esse-bagulho/main/images/prod_be383bed4c.jpg",
+      "data": "2026-12-14"
+    },
+    {
       "nome": "Mochilas Escolares pequenas Para Creche e Pré Escola infantil lançamen…",
       "preco": "19,98",
       "preco_original": "",
@@ -3729,17 +3741,6 @@
       "avaliacoes": "29991",
       "url": "https://www.amazon.com.br/dp/B0HCDTHCL2?tag=acheiessebagu-20",
       "imagem": "https://raw.githubusercontent.com/leandrosoaresluz/achei-esse-bagulho/main/images/B0HCDTHCL2.jpg",
-      "data": "2026-09-15"
-    },
-    {
-      "nome": "Carregador Portátil Mini Power Bank 10000mAh Com 02 Saídas Tipo-C / Lightning",
-      "preco": "31,99",
-      "preco_original": "",
-      "desconto_pct": "",
-      "nota": "4.6",
-      "avaliacoes": "1997",
-      "url": "https://s.shopee.com.br/1AP7fkY8r",
-      "imagem": "https://raw.githubusercontent.com/leandrosoaresluz/achei-esse-bagulho/main/images/prod_f5bd2033ea.jpg",
       "data": "2026-09-15"
     },
     {
@@ -11311,6 +11312,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-14T12:11:03.291978",
+  "atualizado": "2026-12-14T15:01:16.752004",
   "_backfill_count": 25
 }
