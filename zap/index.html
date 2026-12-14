@@ -60,11 +60,12 @@ var ORIGEM = (function () {
 })();
 
 /* conta qual opção foi escolhida e segue pro WhatsApp
-   (mantém zap_canal / zap_comunidade; a origem vai só como parâmetro extra) */
+   (mantém zap_canal / zap_comunidade; a rede vai no campo badge,
+    que o /r/ já grava em story_clicks.badge_variant) */
 function ir(src, destino) {
   try {
     fetch("https://api.acheiessebagulho.com.br/r/" + src + "?src=" + src +
-          (ORIGEM ? "&o=" + ORIGEM : "") +
+          (ORIGEM ? "&badge=" + ORIGEM : "") +
           "&url=" + encodeURIComponent(destino),
           { mode: "no-cors", keepalive: true, credentials: "omit" });
   } catch (e) {}
