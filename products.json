@@ -1,6 +1,18 @@
 {
   "produtos": [
     {
+      "nome": "Shorts Saída De Praia Feminino Tricot Listrado Colorido Com Cordão Roupa Feminina Verão Moda Praia",
+      "preco": "34,90",
+      "preco_original": "96,94",
+      "desconto_pct": "64",
+      "nota": "4.8",
+      "avaliacoes": "3516",
+      "url": "https://api.acheiessebagulho.com.br/r/0e077fd176?url=https%3A%2F%2Fs.shopee.com.br%2FqlrUnHqWG&src=site",
+      "url_afiliado": "https://s.shopee.com.br/qlrUnHqWG",
+      "imagem": "https://raw.githubusercontent.com/leandrosoaresluz/achei-esse-bagulho/main/images/prod_0e077fd176.jpg",
+      "data": "2026-12-15"
+    },
+    {
       "nome": "Portão Pet Grade Para Cachorro (60cm Até 153cm) Cercado de Proteção",
       "preco": "54,90",
       "preco_original": "85,78",
@@ -11349,6 +11361,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-15T09:01:25.078026",
+  "atualizado": "2026-12-15T12:11:58.205095",
   "_backfill_count": 25
 }
