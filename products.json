@@ -1,6 +1,18 @@
 {
   "produtos": [
     {
+      "nome": "Ventilador Torre Silencioso com Controle Remoto 3 Velocidades Timer e Oscilação Ideal para Casa e Escritório ON-VT600",
+      "preco": "354,99",
+      "preco_original": "755,30",
+      "desconto_pct": "53",
+      "nota": "4.8",
+      "avaliacoes": "193",
+      "url": "https://api.acheiessebagulho.com.br/r/ebbc5c2783?url=https%3A%2F%2Fs.shopee.com.br%2F9KkRDIuj40&src=site",
+      "url_afiliado": "https://s.shopee.com.br/9KkRDIuj40",
+      "imagem": "https://raw.githubusercontent.com/leandrosoaresluz/achei-esse-bagulho/main/images/prod_ebbc5c2783.jpg",
+      "data": "2026-12-16"
+    },
+    {
       "nome": "Kit Planta Decorativa: Vaso Trançado Marrom + Pendente Artificial Folhas De Eucalipto",
       "preco": "30,62",
       "preco_original": "50,20",
@@ -11421,6 +11433,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-16T09:01:02.351137",
+  "atualizado": "2026-12-16T12:10:42.483982",
   "_backfill_count": 25
 }
