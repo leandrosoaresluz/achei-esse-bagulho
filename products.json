@@ -1,10 +1,10 @@
 {
   "produtos": [
     {
-      "nome": "Ventilador Torre Silencioso com Controle Remoto 3 Velocidades Timer e Oscilação Ideal para Casa e Escritório ON-VT600",
+      "nome": "Ventilador Torre Silencioso com Controle Remoto 3 Velocidades Timer e …",
       "preco": "354,99",
       "preco_original": "755,30",
-      "desconto_pct": "53",
+      "desconto_pct": "",
       "nota": "4.8",
       "avaliacoes": "193",
       "url": "https://api.acheiessebagulho.com.br/r/ebbc5c2783?url=https%3A%2F%2Fs.shopee.com.br%2F9KkRDIuj40&src=site",
@@ -11433,6 +11433,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-16T12:10:42.483982",
+  "atualizado": "2026-12-16T12:10:50.935875",
   "_backfill_count": 25
 }
