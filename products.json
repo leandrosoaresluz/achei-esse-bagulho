@@ -4,7 +4,7 @@
       "nome": "Desentupidor Para Ralo Com Garra e Pia Pegador de Objetos 0,9m/1,6m",
       "preco": "10,90",
       "preco_original": "13,80",
-      "desconto_pct": "21",
+      "desconto_pct": "",
       "nota": "4.8",
       "avaliacoes": "512",
       "url": "https://api.acheiessebagulho.com.br/r/053bc215c8?url=https%3A%2F%2Fs.shopee.com.br%2F2qWy0HMVOH&src=site",
@@ -11469,6 +11469,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-16T20:09:24.741753",
+  "atualizado": "2026-12-16T20:09:33.528881",
   "_backfill_count": 25
 }
