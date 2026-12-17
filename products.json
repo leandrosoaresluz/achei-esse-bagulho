@@ -1,12 +1,12 @@
 {
   "produtos": [
     {
-      "nome": "BRILHO NOVO Kit Escova Sanitária Sem Contato, Refis Descartáveis com Detergente Incorporado | Cabo + Base + 36 Refis",
+      "nome": "BRILHO NOVO Kit Escova Sanitária Sem Contato, Refis Descartáveis com D…",
       "preco": "39,90",
       "preco_original": "97,32",
-      "desconto_pct": "59",
+      "desconto_pct": "",
       "nota": "4.9",
-      "avaliacoes": "2453",
+      "avaliacoes": "2,453",
       "url": "https://api.acheiessebagulho.com.br/r/228953b405?url=https%3A%2F%2Fs.shopee.com.br%2F50bTufE1br&src=site",
       "url_afiliado": "https://s.shopee.com.br/50bTufE1br",
       "imagem": "https://raw.githubusercontent.com/leandrosoaresluz/achei-esse-bagulho/main/images/prod_228953b405.jpg",
@@ -11541,6 +11541,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-17T20:08:38.615088",
+  "atualizado": "2026-12-17T20:08:47.415410",
   "_backfill_count": 25
 }
