@@ -1,6 +1,18 @@
 {
   "produtos": [
     {
+      "nome": "Protetor Solar Corporal FPS 70 150ml Toque Seco Resistente à Água Proteção UVA e UVB",
+      "preco": "19,99",
+      "preco_original": "35,70",
+      "desconto_pct": "44",
+      "nota": "4.8",
+      "avaliacoes": "2061",
+      "url": "https://api.acheiessebagulho.com.br/r/5a1bdf911b?url=https%3A%2F%2Fs.shopee.com.br%2F6AnQkVo1Jn&src=site",
+      "url_afiliado": "https://s.shopee.com.br/6AnQkVo1Jn",
+      "imagem": "https://raw.githubusercontent.com/leandrosoaresluz/achei-esse-bagulho/main/images/prod_5a1bdf911b.jpg",
+      "data": "2026-12-17"
+    },
+    {
       "nome": "Hub USB C 8 em 1 Adaptador Multifuncional para Notebook Tablet MacBook Tipo C Multiportas",
       "preco": "44,90",
       "preco_original": "59,87",
@@ -11493,6 +11505,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-17T09:01:32.570815",
+  "atualizado": "2026-12-17T12:13:06.314989",
   "_backfill_count": 25
 }
