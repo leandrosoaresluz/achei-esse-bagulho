@@ -4,7 +4,7 @@
       "nome": "Diários de uma apotecária 2 (Kusuriya no Hitorigoto): Light Novel",
       "preco": "47,62",
       "preco_original": "59,90",
-      "desconto_pct": "21",
+      "desconto_pct": "",
       "nota": "4.9",
       "avaliacoes": "342",
       "url": "https://api.acheiessebagulho.com.br/r/4d88ddeb8a?url=https%3A%2F%2Fwww.amazon.com.br%2Fdp%2F6552261950%3Ftag%3Dacheiessebagu-20&src=site",
@@ -11529,6 +11529,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-17T18:18:45.824628",
+  "atualizado": "2026-12-17T18:18:56.202551",
   "_backfill_count": 25
 }
