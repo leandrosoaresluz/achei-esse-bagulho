@@ -1,12 +1,12 @@
 {
   "produtos": [
     {
-      "nome": "Tomada Inteligente Wi-Fi com Smart Plug Com Monitor De Consumo Bivolt | Compatível com Alexa, Google Home, App Tuya Smart Life, Automação Residencial, Linha A Premium",
+      "nome": "Tomada Inteligente Wi-Fi com Smart Plug Com Monitor De Consumo Bivolt …",
       "preco": "36,98",
       "preco_original": "",
       "desconto_pct": "",
       "nota": "5.0",
-      "avaliacoes": "3698",
+      "avaliacoes": "3,698",
       "url": "https://api.acheiessebagulho.com.br/r/d25bd978f8?url=https%3A%2F%2Fwww.amazon.com.br%2Fdp%2FB0HT7CCVD6%3Ftag%3Dacheiessebagu-20&src=site",
       "url_afiliado": "https://www.amazon.com.br/dp/B0HT7CCVD6?tag=acheiessebagu-20",
       "imagem": "https://raw.githubusercontent.com/leandrosoaresluz/achei-esse-bagulho/main/images/B0HT7CCVD6.jpg",
@@ -11601,6 +11601,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-18T18:16:00.720387",
+  "atualizado": "2026-12-18T18:16:08.659902",
   "_backfill_count": 25
 }
