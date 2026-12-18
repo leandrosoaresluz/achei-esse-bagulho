@@ -1,6 +1,18 @@
 {
   "produtos": [
     {
+      "nome": "Pré Treino Venom Underground Pre Workout 300g Dark Lab",
+      "preco": "99,90",
+      "preco_original": "161,13",
+      "desconto_pct": "38",
+      "nota": "4.9",
+      "avaliacoes": "541",
+      "url": "https://api.acheiessebagulho.com.br/r/12d90e4d1b?url=https%3A%2F%2Fs.shopee.com.br%2F40iyFX8ZPp&src=site",
+      "url_afiliado": "https://s.shopee.com.br/40iyFX8ZPp",
+      "imagem": "https://raw.githubusercontent.com/leandrosoaresluz/achei-esse-bagulho/main/images/prod_12d90e4d1b.jpg",
+      "data": "2026-12-18"
+    },
+    {
       "nome": "Balões Ano Novo Balão 2027 + 10 Bexigas + 2 Cortinas Metalizadas - Dec…",
       "preco": "29,00",
       "preco_original": "78,38",
@@ -11577,6 +11589,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-18T12:15:10.872821",
+  "atualizado": "2026-12-18T15:00:46.987814",
   "_backfill_count": 25
 }
