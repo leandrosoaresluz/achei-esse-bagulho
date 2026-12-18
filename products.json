@@ -4,7 +4,7 @@
       "nome": "Repetidor Sinal Sem Fio Alta Velocidade Longa Distancia Wifi cd3005",
       "preco": "43,50",
       "preco_original": "60,42",
-      "desconto_pct": "28",
+      "desconto_pct": "",
       "nota": "4.8",
       "avaliacoes": "508",
       "url": "https://api.acheiessebagulho.com.br/r/e66bab8b8c?url=https%3A%2F%2Fs.shopee.com.br%2F30qPWwnFVR&src=site",
@@ -11613,6 +11613,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-18T20:08:30.068382",
+  "atualizado": "2026-12-18T20:08:37.660093",
   "_backfill_count": 25
 }
