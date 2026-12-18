@@ -1,6 +1,18 @@
 {
   "produtos": [
     {
+      "nome": "Calça Legging Feminina com Bolsos Laterais Cintura Alta Zero Transparência Academia Fitness Atletyca",
+      "preco": "56,90",
+      "preco_original": "84,93",
+      "desconto_pct": "33",
+      "nota": "4.8",
+      "avaliacoes": "2035",
+      "url": "https://api.acheiessebagulho.com.br/r/2385a368d4?url=https%3A%2F%2Fs.shopee.com.br%2F80F5srmvF8&src=site",
+      "url_afiliado": "https://s.shopee.com.br/80F5srmvF8",
+      "imagem": "https://raw.githubusercontent.com/leandrosoaresluz/achei-esse-bagulho/main/images/prod_2385a368d4.jpg",
+      "data": "2026-12-17"
+    },
+    {
       "nome": "BRILHO NOVO Kit Escova Sanitária Sem Contato, Refis Descartáveis com D…",
       "preco": "39,90",
       "preco_original": "97,32",
@@ -11541,6 +11553,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-17T20:08:47.415410",
+  "atualizado": "2026-12-17T22:01:15.866888",
   "_backfill_count": 25
 }
