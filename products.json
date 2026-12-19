@@ -1,6 +1,18 @@
 {
   "produtos": [
     {
+      "nome": "Conjunto Infantil Masculino De Verão – Camiseta Algodão + Bermuda Confortável | 1 a 12 Anos",
+      "preco": "38,90",
+      "preco_original": "49,87",
+      "desconto_pct": "22",
+      "nota": "4.8",
+      "avaliacoes": "6302",
+      "url": "https://api.acheiessebagulho.com.br/r/012714cb89?url=https%3A%2F%2Fs.shopee.com.br%2F7pvhHRjWkk&src=site",
+      "url_afiliado": "https://s.shopee.com.br/7pvhHRjWkk",
+      "imagem": "https://raw.githubusercontent.com/leandrosoaresluz/achei-esse-bagulho/main/images/prod_012714cb89.jpg",
+      "data": "2026-12-18"
+    },
+    {
       "nome": "Repetidor Sinal Sem Fio Alta Velocidade Longa Distancia Wifi cd3005",
       "preco": "43,50",
       "preco_original": "60,42",
@@ -11613,6 +11625,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-18T20:08:37.660093",
+  "atualizado": "2026-12-18T22:01:11.259612",
   "_backfill_count": 25
 }
