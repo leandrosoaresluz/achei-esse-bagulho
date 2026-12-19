@@ -1,12 +1,12 @@
 {
   "produtos": [
     {
-      "nome": "TINTA DIRETO NA FERRUGEM ESM. SINT 900ML BRASILUX - TINTA PARA PORTÃO TINTA PARA JANELA.",
+      "nome": "TINTA DIRETO NA FERRUGEM ESM. SINT 900ML BRASILUX - TINTA PARA PORTÃO …",
       "preco": "43,90",
       "preco_original": "58,53",
-      "desconto_pct": "25",
+      "desconto_pct": "",
       "nota": "4.9",
-      "avaliacoes": "4439",
+      "avaliacoes": "4,439",
       "url": "https://api.acheiessebagulho.com.br/r/55463c44e5?url=https%3A%2F%2Fs.shopee.com.br%2F7AfyUc6W2u&src=site",
       "url_afiliado": "https://s.shopee.com.br/7AfyUc6W2u",
       "imagem": "https://raw.githubusercontent.com/leandrosoaresluz/achei-esse-bagulho/main/images/prod_55463c44e5.jpg",
@@ -11685,6 +11685,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-19T20:07:47.256784",
+  "atualizado": "2026-12-19T20:07:55.648788",
   "_backfill_count": 25
 }
