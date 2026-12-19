@@ -1,6 +1,18 @@
 {
   "produtos": [
     {
+      "nome": "Kit 2 Cabos Carregador Tipo C 6A 120W Turbo 2 Metros Reforçado Premium Original",
+      "preco": "39,90",
+      "preco_original": "54,66",
+      "desconto_pct": "27",
+      "nota": "4.8",
+      "avaliacoes": "172",
+      "url": "https://api.acheiessebagulho.com.br/r/433dfad757?url=https%3A%2F%2Fs.shopee.com.br%2F9pgmn9ZCNR&src=site",
+      "url_afiliado": "https://s.shopee.com.br/9pgmn9ZCNR",
+      "imagem": "https://raw.githubusercontent.com/leandrosoaresluz/achei-esse-bagulho/main/images/prod_433dfad757.jpg",
+      "data": "2026-12-19"
+    },
+    {
       "nome": "Fio De Fada De 2M Com Luzes De Fadas Led Para Decoração De Casa E Fest…",
       "preco": "7,99",
       "preco_original": "17,37",
@@ -11649,6 +11661,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-19T12:12:41.255113",
+  "atualizado": "2026-12-19T15:01:24.181027",
   "_backfill_count": 25
 }
