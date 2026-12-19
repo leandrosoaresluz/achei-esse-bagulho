@@ -1,6 +1,18 @@
 {
   "produtos": [
     {
+      "nome": "Fio De Fada De 2M Com Luzes De Fadas Led Para Decoração De Casa E Festa De Natal",
+      "preco": "7,99",
+      "preco_original": "17,37",
+      "desconto_pct": "54",
+      "nota": "4.8",
+      "avaliacoes": "8153",
+      "url": "https://api.acheiessebagulho.com.br/r/997adfd8ba?url=https%3A%2F%2Fs.shopee.com.br%2F8KryoHwDt5&src=site",
+      "url_afiliado": "https://s.shopee.com.br/8KryoHwDt5",
+      "imagem": "https://raw.githubusercontent.com/leandrosoaresluz/achei-esse-bagulho/main/images/prod_997adfd8ba.jpg",
+      "data": "2026-12-19"
+    },
+    {
       "nome": "Cabo Mop Giratório Completo Com 140 Cm - Mazzal",
       "preco": "32,90",
       "preco_original": "52,22",
@@ -11637,6 +11649,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-19T09:00:58.671074",
+  "atualizado": "2026-12-19T12:12:32.725677",
   "_backfill_count": 25
 }
