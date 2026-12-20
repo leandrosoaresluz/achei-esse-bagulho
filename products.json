@@ -1,6 +1,18 @@
 {
   "produtos": [
     {
+      "nome": "Kit Sabonete + Hidratante + Esfoliante Rhenuks 200ml Corpo e Rosto 10 fragrâncias",
+      "preco": "32,98",
+      "preco_original": "49,97",
+      "desconto_pct": "34",
+      "nota": "4.8",
+      "avaliacoes": "970",
+      "url": "https://api.acheiessebagulho.com.br/r/a085be4699?url=https%3A%2F%2Fs.shopee.com.br%2F9KkWf73uGf&src=site",
+      "url_afiliado": "https://s.shopee.com.br/9KkWf73uGf",
+      "imagem": "https://raw.githubusercontent.com/leandrosoaresluz/achei-esse-bagulho/main/images/prod_a085be4699.jpg",
+      "data": "2026-12-19"
+    },
+    {
       "nome": "TINTA DIRETO NA FERRUGEM ESM. SINT 900ML BRASILUX - TINTA PARA PORTÃO …",
       "preco": "43,90",
       "preco_original": "58,53",
@@ -11685,6 +11697,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-19T20:07:55.648788",
+  "atualizado": "2026-12-19T22:01:12.953531",
   "_backfill_count": 25
 }
