@@ -1,10 +1,10 @@
 {
   "produtos": [
     {
-      "nome": "Assento Sanitário Almofadado Tampa de Vaso Estampa Mármore Marmorizado Oval Compacta",
+      "nome": "Assento Sanitário Almofadado Tampa de Vaso Estampa Mármore Marmorizado…",
       "preco": "49,90",
       "preco_original": "99,80",
-      "desconto_pct": "50",
+      "desconto_pct": "",
       "nota": "4.7",
       "avaliacoes": "643",
       "url": "https://api.acheiessebagulho.com.br/r/a01d15b271?url=https%3A%2F%2Fs.shopee.com.br%2F4B2RyI9ddh&src=site",
@@ -11317,6 +11317,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-20T20:08:33.555699",
+  "atualizado": "2026-12-20T20:08:41.615335",
   "_backfill_count": 25
 }
