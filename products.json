@@ -1,6 +1,18 @@
 {
   "produtos": [
     {
+      "nome": "HONEYWHALE M2 MAX Patinete Elétrico Adulto, 500W Scooter Eletrica, 32KM/H Velocidade, 22KM Autonomia",
+      "preco": "2299,00",
+      "preco_original": "4789,58",
+      "desconto_pct": "52",
+      "nota": "4.9",
+      "avaliacoes": "7",
+      "url": "https://api.acheiessebagulho.com.br/r/d4e5819265?url=https%3A%2F%2Fs.shopee.com.br%2F50bYdCQQbt&src=site",
+      "url_afiliado": "https://s.shopee.com.br/50bYdCQQbt",
+      "imagem": "https://raw.githubusercontent.com/leandrosoaresluz/achei-esse-bagulho/main/images/prod_d4e5819265.jpg",
+      "data": "2026-12-20"
+    },
+    {
       "nome": "Cortina de Box Banheiro Poliéster Impermeável e Antimofo Várias Cores …",
       "preco": "28,49",
       "preco_original": "49,98",
@@ -11281,6 +11293,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-20T12:11:14.312837",
+  "atualizado": "2026-12-20T15:01:19.596038",
   "_backfill_count": 25
 }
