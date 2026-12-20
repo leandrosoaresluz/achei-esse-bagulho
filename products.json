@@ -1,10 +1,10 @@
 {
   "produtos": [
     {
-      "nome": "Cortina de Box Banheiro Poliéster Impermeável e Antimofo Várias Cores 138x198cm - Resistente à Água e Fácil de Instalar",
+      "nome": "Cortina de Box Banheiro Poliéster Impermeável e Antimofo Várias Cores …",
       "preco": "28,49",
       "preco_original": "49,98",
-      "desconto_pct": "43",
+      "desconto_pct": "",
       "nota": "4.8",
       "avaliacoes": "154",
       "url": "https://api.acheiessebagulho.com.br/r/446ab3b016?url=https%3A%2F%2Fs.shopee.com.br%2F4LLrdgfzdt&src=site",
@@ -11281,6 +11281,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-20T12:11:05.715917",
+  "atualizado": "2026-12-20T12:11:14.312837",
   "_backfill_count": 25
 }
