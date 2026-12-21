@@ -1,10 +1,10 @@
 {
   "produtos": [
     {
-      "nome": "Guelph Kit Mochila azul com rodas com motivo de astronautas da equipada com lancheira e bolsa para material escolar",
+      "nome": "Guelph Kit Mochila azul com rodas com motivo de astronautas da equipad…",
       "preco": "229,90",
       "preco_original": "376,89",
-      "desconto_pct": "39",
+      "desconto_pct": "",
       "nota": "5.0",
       "avaliacoes": "104",
       "url": "https://api.acheiessebagulho.com.br/r/a401a87053?url=https%3A%2F%2Fs.shopee.com.br%2F5frGp3jHKJ&src=site",
@@ -11353,6 +11353,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-21T12:15:39.419684",
+  "atualizado": "2026-12-21T12:15:49.163505",
   "_backfill_count": 25
 }
