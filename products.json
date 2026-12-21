@@ -1,6 +1,18 @@
 {
   "produtos": [
     {
+      "nome": "HAYLOU Watch Hyper GPS Tela AMOLED 1,97 , Voz Inteligente IA, Mapa Offline, 5ATM Relógio Inteligente",
+      "preco": "389,00",
+      "preco_original": "904,65",
+      "desconto_pct": "57",
+      "nota": "5.0",
+      "avaliacoes": "19",
+      "url": "https://api.acheiessebagulho.com.br/r/05c8453645?url=https%3A%2F%2Fs.shopee.com.br%2FAUwTeXglb2&src=site",
+      "url_afiliado": "https://s.shopee.com.br/AUwTeXglb2",
+      "imagem": "https://raw.githubusercontent.com/leandrosoaresluz/achei-esse-bagulho/main/images/prod_05c8453645.jpg",
+      "data": "2026-12-21"
+    },
+    {
       "nome": "Insider Tech T-Shirt Gola U Masculina",
       "preco": "71,90",
       "preco_original": "159,00",
@@ -11366,6 +11378,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-21T18:20:17.337991",
+  "atualizado": "2026-12-21T20:09:16.264638",
   "_backfill_count": 25
 }
