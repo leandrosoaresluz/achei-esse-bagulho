@@ -1,6 +1,18 @@
 {
   "produtos": [
     {
+      "nome": "Câmera Externa Ip a Prova D'água 4mp wifi ptz com Infravermelho lente dupla Bivolt 110/220V WiFi 360 -G1",
+      "preco": "59,99",
+      "preco_original": "171,40",
+      "desconto_pct": "65",
+      "nota": "4.9",
+      "avaliacoes": "3473",
+      "url": "https://api.acheiessebagulho.com.br/r/4a340afef5?url=https%3A%2F%2Fs.shopee.com.br%2F6fjofwYEE6&src=site",
+      "url_afiliado": "https://s.shopee.com.br/6fjofwYEE6",
+      "imagem": "https://raw.githubusercontent.com/leandrosoaresluz/achei-esse-bagulho/main/images/prod_4a340afef5.jpg",
+      "data": "2026-12-21"
+    },
+    {
       "nome": "HAYLOU Watch Hyper GPS Tela AMOLED 1,97 , Voz Inteligente IA, Mapa Off…",
       "preco": "389,00",
       "preco_original": "904,65",
@@ -11378,6 +11390,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-21T20:09:24.508373",
+  "atualizado": "2026-12-21T22:00:54.203624",
   "_backfill_count": 25
 }
