@@ -1,12 +1,12 @@
 {
   "produtos": [
     {
-      "nome": "Projetor Luz Natal LED RGB Dinâmica Rotativa Transparente Projeção para Natal Bivolt",
+      "nome": "Projetor Luz Natal LED RGB Dinâmica Rotativa Transparente Projeção par…",
       "preco": "42,59",
       "preco_original": "59,99",
-      "desconto_pct": "29",
+      "desconto_pct": "",
       "nota": "4.8",
-      "avaliacoes": "2574",
+      "avaliacoes": "2,574",
       "url": "https://api.acheiessebagulho.com.br/r/be62daf789?url=https%3A%2F%2Fs.shopee.com.br%2F2qX5iFNYcy&src=site",
       "url_afiliado": "https://s.shopee.com.br/2qX5iFNYcy",
       "imagem": "https://raw.githubusercontent.com/leandrosoaresluz/achei-esse-bagulho/main/images/prod_be62daf789.jpg",
@@ -11511,6 +11511,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-23T20:09:15.173501",
+  "atualizado": "2026-12-23T20:09:24.369424",
   "_backfill_count": 25
 }
