@@ -1,6 +1,18 @@
 {
   "produtos": [
     {
+      "nome": "3L Picador De Alimentos Moedor De Carne Mixer Elétrica Processador Cozinha Casa Alho - 110v-220v",
+      "preco": "69,00",
+      "preco_original": "160,47",
+      "desconto_pct": "57",
+      "nota": "4.8",
+      "avaliacoes": "3905",
+      "url": "https://api.acheiessebagulho.com.br/r/d7a799b3ec?url=https%3A%2F%2Fs.shopee.com.br%2F2VuI2WA5fV&src=site",
+      "url_afiliado": "https://s.shopee.com.br/2VuI2WA5fV",
+      "imagem": "https://raw.githubusercontent.com/leandrosoaresluz/achei-esse-bagulho/main/images/prod_d7a799b3ec.jpg",
+      "data": "2026-12-23"
+    },
+    {
       "nome": "Suporte Abdominal com Ventosa Ajustável – Fitness Unissex | Treino em Casa Prático e Seguro V2",
       "preco": "41,99",
       "preco_original": "127,24",
@@ -6468,17 +6480,6 @@
       "data": "2026-07-10"
     },
     {
-      "nome": "3L Picador De Alimentos Moedor De Carne Mixer Elétrica Processador Cozinha Casa Alho - 110v-220v",
-      "preco": "66,88",
-      "preco_original": "",
-      "desconto_pct": "",
-      "nota": "4.8",
-      "avaliacoes": "7072",
-      "url": "https://s.shopee.com.br/AKYrzzsvFr",
-      "imagem": "https://raw.githubusercontent.com/leandrosoaresluz/achei-esse-bagulho/main/images/prod_2b18681048.jpg",
-      "data": "2026-07-10"
-    },
-    {
       "nome": "The Last Of Us Part I - PlayStation 5",
       "preco": "129,90",
       "preco_original": "169,90",
@@ -11462,6 +11463,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-22T22:01:14.609701",
+  "atualizado": "2026-12-23T09:00:58.914341",
   "_backfill_count": 25
 }
