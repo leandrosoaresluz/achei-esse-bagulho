@@ -4,7 +4,7 @@
       "nome": "Taças De Vidro 145ml Conjunto 6 Peças Para champagne",
       "preco": "59,88",
       "preco_original": "124,75",
-      "desconto_pct": "52",
+      "desconto_pct": "",
       "nota": "4.8",
       "avaliacoes": "165",
       "url": "https://api.acheiessebagulho.com.br/r/0decdf7510?url=https%3A%2F%2Fs.shopee.com.br%2F30qYptLzK1&src=site",
@@ -11475,6 +11475,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-23T12:16:26.449818",
+  "atualizado": "2026-12-23T12:16:38.237782",
   "_backfill_count": 25
 }
