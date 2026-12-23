@@ -1,6 +1,18 @@
 {
   "produtos": [
     {
+      "nome": "Taças De Vidro 145ml Conjunto 6 Peças Para champagne",
+      "preco": "59,88",
+      "preco_original": "124,75",
+      "desconto_pct": "52",
+      "nota": "4.8",
+      "avaliacoes": "165",
+      "url": "https://api.acheiessebagulho.com.br/r/0decdf7510?url=https%3A%2F%2Fs.shopee.com.br%2F30qYptLzK1&src=site",
+      "url_afiliado": "https://s.shopee.com.br/30qYptLzK1",
+      "imagem": "https://raw.githubusercontent.com/leandrosoaresluz/achei-esse-bagulho/main/images/prod_0decdf7510.jpg",
+      "data": "2026-12-23"
+    },
+    {
       "nome": "3L Picador De Alimentos Moedor De Carne Mixer Elétrica Processador Cozinha Casa Alho - 110v-220v",
       "preco": "69,00",
       "preco_original": "160,47",
@@ -11463,6 +11475,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-23T09:00:58.914341",
+  "atualizado": "2026-12-23T12:16:26.449818",
   "_backfill_count": 25
 }
