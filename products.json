@@ -1,12 +1,12 @@
 {
   "produtos": [
     {
-      "nome": "AUXOM Faqueiro 24 Peças em Aço Inox 430 -Jogo de Talheres Premium com Caixa Natal Litografada, Polido e Espelhado de faca e garfo Conjunto para Mesa Posta e Utensílios de Casa/Restaurante (Dourado)",
+      "nome": "AUXOM Faqueiro 24 Peças em Aço Inox 430 -Jogo de Talheres Premium com …",
       "preco": "54,14",
       "preco_original": "79,99",
-      "desconto_pct": "32",
+      "desconto_pct": "",
       "nota": "5.0",
-      "avaliacoes": "5699",
+      "avaliacoes": "5,699",
       "url": "https://api.acheiessebagulho.com.br/r/10a5a3b320?url=https%3A%2F%2Fwww.amazon.com.br%2Fdp%2FB0HTF6GL7H%3Ftag%3Dacheiessebagu-20&src=site",
       "url_afiliado": "https://www.amazon.com.br/dp/B0HTF6GL7H?tag=acheiessebagu-20",
       "imagem": "https://raw.githubusercontent.com/leandrosoaresluz/achei-esse-bagulho/main/images/B0HTF6GL7H.jpg",
@@ -11499,6 +11499,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-23T18:21:18.764762",
+  "atualizado": "2026-12-23T18:21:27.576325",
   "_backfill_count": 25
 }
