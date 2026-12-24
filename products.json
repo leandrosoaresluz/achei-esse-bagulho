@@ -1,6 +1,18 @@
 {
   "produtos": [
     {
+      "nome": "Headset Gamer TGT Diver V2, Rainbow, Drivers 40mm, Preto, TGT-DVR-RGB02",
+      "preco": "60,90",
+      "preco_original": "174,00",
+      "desconto_pct": "65",
+      "nota": "4.9",
+      "avaliacoes": "1456",
+      "url": "https://api.acheiessebagulho.com.br/r/e9a79b2ca2?url=https%3A%2F%2Fs.shopee.com.br%2F907nZo3qaK&src=site",
+      "url_afiliado": "https://s.shopee.com.br/907nZo3qaK",
+      "imagem": "https://raw.githubusercontent.com/leandrosoaresluz/achei-esse-bagulho/main/images/prod_e9a79b2ca2.jpg",
+      "data": "2026-12-24"
+    },
+    {
       "nome": "Alicate TITANIUM Universal Multifuncional Diagonal Corta E Decapa Fio Eletricista Profissional",
       "preco": "30,66",
       "preco_original": "76,65",
@@ -11535,6 +11547,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-24T09:01:10.168243",
+  "atualizado": "2026-12-24T12:14:58.421959",
   "_backfill_count": 25
 }
