@@ -1,6 +1,18 @@
 {
   "produtos": [
     {
+      "nome": "Cortador de unhas de cães e gatos, kit com alicate luminoso e lixa básica",
+      "preco": "19,99",
+      "preco_original": "49,97",
+      "desconto_pct": "60",
+      "nota": "4.9",
+      "avaliacoes": "616",
+      "url": "https://api.acheiessebagulho.com.br/r/c4300a4a4c?url=https%3A%2F%2Fs.shopee.com.br%2F40j7t565Da&src=site",
+      "url_afiliado": "https://s.shopee.com.br/40j7t565Da",
+      "imagem": "https://raw.githubusercontent.com/leandrosoaresluz/achei-esse-bagulho/main/images/prod_c4300a4a4c.jpg",
+      "data": "2026-12-24"
+    },
+    {
       "nome": "Toalha Automotiva Premium de Microfibra 60x90cm 600GSM para Secagem de…",
       "preco": "50,25",
       "preco_original": "56,90",
@@ -11571,6 +11583,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-24T18:22:46.425830",
+  "atualizado": "2026-12-24T20:08:57.815797",
   "_backfill_count": 25
 }
