@@ -1,6 +1,18 @@
 {
   "produtos": [
     {
+      "nome": "Alicate TITANIUM Universal Multifuncional Diagonal Corta E Decapa Fio Eletricista Profissional",
+      "preco": "30,66",
+      "preco_original": "76,65",
+      "desconto_pct": "60",
+      "nota": "4.9",
+      "avaliacoes": "764",
+      "url": "https://api.acheiessebagulho.com.br/r/edbc6a0df4?url=https%3A%2F%2Fs.shopee.com.br%2F8VBWmR9cRe&src=site",
+      "url_afiliado": "https://s.shopee.com.br/8VBWmR9cRe",
+      "imagem": "https://raw.githubusercontent.com/leandrosoaresluz/achei-esse-bagulho/main/images/prod_edbc6a0df4.jpg",
+      "data": "2026-12-24"
+    },
+    {
       "nome": "Chinelo Asuna Super Confortável Nuvem Masculino Antiderrapante Nova Moda 2025",
       "preco": "51,90",
       "preco_original": "70,14",
@@ -11523,6 +11535,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-23T22:01:45.119471",
+  "atualizado": "2026-12-24T09:01:10.168243",
   "_backfill_count": 25
 }
