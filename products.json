@@ -1,6 +1,18 @@
 {
   "produtos": [
     {
+      "nome": "Chinelo Asuna Super Confortável Nuvem Masculino Antiderrapante Nova Moda 2025",
+      "preco": "51,90",
+      "preco_original": "70,14",
+      "desconto_pct": "26",
+      "nota": "4.7",
+      "avaliacoes": "2960",
+      "url": "https://api.acheiessebagulho.com.br/r/40b1910c81?url=https%3A%2F%2Fs.shopee.com.br%2F8poMRm6l5t&src=site",
+      "url_afiliado": "https://s.shopee.com.br/8poMRm6l5t",
+      "imagem": "https://raw.githubusercontent.com/leandrosoaresluz/achei-esse-bagulho/main/images/prod_40b1910c81.jpg",
+      "data": "2026-12-23"
+    },
+    {
       "nome": "Projetor Luz Natal LED RGB Dinâmica Rotativa Transparente Projeção par…",
       "preco": "42,59",
       "preco_original": "59,99",
@@ -11511,6 +11523,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-23T20:09:24.369424",
+  "atualizado": "2026-12-23T22:01:45.119471",
   "_backfill_count": 25
 }
