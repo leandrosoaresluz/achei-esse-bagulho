@@ -1,6 +1,18 @@
 {
   "produtos": [
     {
+      "nome": "Carregador 120w Turbo Xiaomi Redmi Android Original Fonte Rápida Com Cabo Tipo C Para Lightning",
+      "preco": "32,10",
+      "preco_original": "50,16",
+      "desconto_pct": "36",
+      "nota": "4.6",
+      "avaliacoes": "3994",
+      "url": "https://api.acheiessebagulho.com.br/r/1bc09b077c?url=https%3A%2F%2Fs.shopee.com.br%2F7VIzzN8Zxe&src=site",
+      "url_afiliado": "https://s.shopee.com.br/7VIzzN8Zxe",
+      "imagem": "https://raw.githubusercontent.com/leandrosoaresluz/achei-esse-bagulho/main/images/prod_1bc09b077c.jpg",
+      "data": "2026-12-24"
+    },
+    {
       "nome": "Headset Gamer TGT Diver V2, Rainbow, Drivers 40mm, Preto, TGT-DVR-RGB0…",
       "preco": "60,90",
       "preco_original": "174,00",
@@ -11547,6 +11559,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-24T12:15:07.891147",
+  "atualizado": "2026-12-24T15:01:29.618717",
   "_backfill_count": 25
 }
