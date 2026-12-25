@@ -1,10 +1,10 @@
 {
   "produtos": [
     {
-      "nome": "Kit 10 Caixinhas Caixa Caneca Xicara Embalagem Reforçada Decorada para Doces Lembrancinha",
+      "nome": "Kit 10 Caixinhas Caixa Caneca Xicara Embalagem Reforçada Decorada para…",
       "preco": "24,99",
       "preco_original": "49,98",
-      "desconto_pct": "50",
+      "desconto_pct": "",
       "nota": "5.0",
       "avaliacoes": "154",
       "url": "https://api.acheiessebagulho.com.br/r/82ad346853?url=https%3A%2F%2Fs.shopee.com.br%2F2LatLdOUxP&src=site",
@@ -11619,6 +11619,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-25T12:14:14.164457",
+  "atualizado": "2026-12-25T12:14:24.324910",
   "_backfill_count": 25
 }
