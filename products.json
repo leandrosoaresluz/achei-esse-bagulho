@@ -1,6 +1,18 @@
 {
   "produtos": [
     {
+      "nome": "Vestido Longo Bordado Moda Evangélica Elegante para festa e casuais + varias cores",
+      "preco": "85,90",
+      "preco_original": "",
+      "desconto_pct": "",
+      "nota": "4.9",
+      "avaliacoes": "994",
+      "url": "https://api.acheiessebagulho.com.br/r/f1f4e1dd75?url=https%3A%2F%2Fs.shopee.com.br%2FA00L26ASJ7&src=site",
+      "url_afiliado": "https://s.shopee.com.br/A00L26ASJ7",
+      "imagem": "https://raw.githubusercontent.com/leandrosoaresluz/achei-esse-bagulho/main/images/prod_f1f4e1dd75.jpg",
+      "data": "2026-12-25"
+    },
+    {
       "nome": "Torneira com Filtro Gourmet Parede Cozinha Inox Bica Articulada Flexív…",
       "preco": "80,65",
       "preco_original": "",
@@ -11643,6 +11655,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-25T18:16:24.273895",
+  "atualizado": "2026-12-25T20:08:25.216390",
   "_backfill_count": 25
 }
