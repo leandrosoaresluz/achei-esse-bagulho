@@ -1,12 +1,12 @@
 {
   "produtos": [
     {
-      "nome": "Capa para Samsung Galaxy Tab S10 Lite/ S10 FE/ S9 FE/ S9 (10,9\"/11\"), Preto | Capinha com Suporte para S Pen, Apoio Dobrável e Múltiplos ângulos de Visualização para SM-X400/X406B/X520/X526B/X510/X516B",
+      "nome": "Capa para Samsung Galaxy Tab S10 Lite/ S10 FE/ S9 FE/ S9 (10,9\"/11\"), …",
       "preco": "52,24",
       "preco_original": "",
       "desconto_pct": "",
       "nota": "5.0",
-      "avaliacoes": "5499",
+      "avaliacoes": "5,499",
       "url": "https://api.acheiessebagulho.com.br/r/a9a5097db8?url=https%3A%2F%2Fwww.amazon.com.br%2Fdp%2FB0HQ6QFQ2W%3Ftag%3Dacheiessebagu-20&src=site",
       "url_afiliado": "https://www.amazon.com.br/dp/B0HQ6QFQ2W?tag=acheiessebagu-20",
       "imagem": "https://raw.githubusercontent.com/leandrosoaresluz/achei-esse-bagulho/main/images/B0HQ6QFQ2W.jpg",
@@ -11715,6 +11715,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-26T18:16:23.523061",
+  "atualizado": "2026-12-26T18:16:34.708286",
   "_backfill_count": 25
 }
