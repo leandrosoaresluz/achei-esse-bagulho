@@ -1,10 +1,10 @@
 {
   "produtos": [
     {
-      "nome": "Tamanco Feminino Tira Plataforma Sandália Confortável Chinelo Mule Flatform Blogueira Slide Papete",
+      "nome": "Tamanco Feminino Tira Plataforma Sandália Confortável Chinelo Mule Fla…",
       "preco": "69,90",
       "preco_original": "109,22",
-      "desconto_pct": "36",
+      "desconto_pct": "",
       "nota": "4.8",
       "avaliacoes": "944",
       "url": "https://api.acheiessebagulho.com.br/r/3b85564754?url=https%3A%2F%2Fs.shopee.com.br%2F6VQW3Od4NN&src=site",
@@ -11727,6 +11727,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-26T20:10:01.493620",
+  "atualizado": "2026-12-26T20:10:10.748395",
   "_backfill_count": 25
 }
