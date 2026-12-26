@@ -1,10 +1,10 @@
 {
   "produtos": [
     {
-      "nome": "Eico Pro Spray Fluído Leave-in Finalizador Protetor Térmico Filtro Solar Hidratante 0% Frizz 200ml",
+      "nome": "Eico Pro Spray Fluído Leave-in Finalizador Protetor Térmico Filtro Sol…",
       "preco": "38,21",
       "preco_original": "69,47",
-      "desconto_pct": "45",
+      "desconto_pct": "",
       "nota": "4.9",
       "avaliacoes": "869",
       "url": "https://api.acheiessebagulho.com.br/r/e02acafba6?url=https%3A%2F%2Fs.shopee.com.br%2FW9IdysHOR&src=site",
@@ -11691,6 +11691,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-26T12:16:43.202888",
+  "atualizado": "2026-12-26T12:16:52.993750",
   "_backfill_count": 25
 }
