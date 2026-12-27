@@ -1,6 +1,18 @@
 {
   "produtos": [
     {
+      "nome": "Projetor LED Natalino 16 Temas Luzes de Natal Desenhos Coloridos Rotação 270° Decoração Casa Jardim Parede Festa",
+      "preco": "39,88",
+      "preco_original": "99,70",
+      "desconto_pct": "60",
+      "nota": "4.6",
+      "avaliacoes": "4361",
+      "url": "https://api.acheiessebagulho.com.br/r/5297ca855a?url=https%3A%2F%2Fs.shopee.com.br%2F4VfSnlYYgJ&src=site",
+      "url_afiliado": "https://s.shopee.com.br/4VfSnlYYgJ",
+      "imagem": "https://raw.githubusercontent.com/leandrosoaresluz/achei-esse-bagulho/main/images/prod_5297ca855a.jpg",
+      "data": "2026-12-27"
+    },
+    {
       "nome": "Manta Cobertor Microfibra Casal Queen Super Quentinha Toque Macio Cereja Habitat",
       "preco": "52,89",
       "preco_original": "89,64",
@@ -11299,6 +11311,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-27T04:10:08.579558",
+  "atualizado": "2026-12-27T09:01:10.900089",
   "_backfill_count": 25
 }
