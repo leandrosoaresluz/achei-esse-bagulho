@@ -1,6 +1,18 @@
 {
   "produtos": [
     {
+      "nome": "5 Pçs Decoração De Natal Glitter Bagas Buquê De Flores Artificiais Enfeites De Árvore Para Casa Ano Novo",
+      "preco": "11,91",
+      "preco_original": "23,82",
+      "desconto_pct": "50",
+      "nota": "4.8",
+      "avaliacoes": "3064",
+      "url": "https://api.acheiessebagulho.com.br/r/b67f9e394d?url=https%3A%2F%2Fs.shopee.com.br%2F8fV1xuE5ew&src=site",
+      "url_afiliado": "https://s.shopee.com.br/8fV1xuE5ew",
+      "imagem": "https://raw.githubusercontent.com/leandrosoaresluz/achei-esse-bagulho/main/images/prod_b67f9e394d.jpg",
+      "data": "2026-12-27"
+    },
+    {
       "nome": "Projetor LED Natalino 16 Temas Luzes de Natal Desenhos Coloridos Rotação 270° Decoração Casa Jardim Parede Festa",
       "preco": "39,88",
       "preco_original": "99,70",
@@ -11311,6 +11323,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-27T09:01:10.900089",
+  "atualizado": "2026-12-27T12:13:04.844982",
   "_backfill_count": 25
 }
