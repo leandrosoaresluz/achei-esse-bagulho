@@ -1,6 +1,18 @@
 {
   "produtos": [
     {
+      "nome": "Kit 20 Itens Treino em Casa: Elásticos Extensor + Mini Band + Thera Band + Corda De Pular + Guia de Exercícios Exclusivo",
+      "preco": "54,48",
+      "preco_original": "78,96",
+      "desconto_pct": "31",
+      "nota": "4.8",
+      "avaliacoes": "1787",
+      "url": "https://api.acheiessebagulho.com.br/r/baa5c4c7d5?url=https%3A%2F%2Fs.shopee.com.br%2FAUwgLXPcZg&src=site",
+      "url_afiliado": "https://s.shopee.com.br/AUwgLXPcZg",
+      "imagem": "https://raw.githubusercontent.com/leandrosoaresluz/achei-esse-bagulho/main/images/prod_baa5c4c7d5.jpg",
+      "data": "2026-12-27"
+    },
+    {
       "nome": "5 Pçs Decoração De Natal Glitter Bagas Buquê De Flores Artificiais Enf…",
       "preco": "11,91",
       "preco_original": "23,82",
@@ -7286,17 +7298,6 @@
       "data": "2026-07-17"
     },
     {
-      "nome": "Kit 20 Itens Treino em Casa: Elásticos Extensor + Mini Band + Thera Band + Corda De Pular + Guia de Exercícios Exclusivo",
-      "preco": "56,87",
-      "preco_original": "",
-      "desconto_pct": "",
-      "nota": "4.8",
-      "avaliacoes": "3386",
-      "url": "https://s.shopee.com.br/3LPJONPLr8",
-      "imagem": "https://raw.githubusercontent.com/leandrosoaresluz/achei-esse-bagulho/main/images/prod_9ded02b54b.jpg",
-      "data": "2026-07-17"
-    },
-    {
       "nome": "Moletom com Zíper Blusa de Frio Com Capuz Casaco Flanelado Moleton de Algodão Aberto Unissex Feminino Masculino Liso Sem Estampa Jaqueta",
       "preco": "69,90",
       "preco_original": "",
@@ -11323,6 +11324,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-27T12:13:13.703717",
+  "atualizado": "2026-12-27T15:01:11.164504",
   "_backfill_count": 25
 }
