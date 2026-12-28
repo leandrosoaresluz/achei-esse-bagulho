@@ -1,6 +1,18 @@
 {
   "produtos": [
     {
+      "nome": "Creamy Creme Hidratante Facial Calming Cream Kit com 2 Unidades | Kit de Cuidados Especiais",
+      "preco": "81,40",
+      "preco_original": "105,24",
+      "desconto_pct": "23",
+      "nota": "5.0",
+      "avaliacoes": "8568",
+      "url": "https://api.acheiessebagulho.com.br/r/43a9bafd40?url=https%3A%2F%2Fwww.amazon.com.br%2Fdp%2FB0HNL8VMV5%3Ftag%3Dacheiessebagu-20&src=site",
+      "url_afiliado": "https://www.amazon.com.br/dp/B0HNL8VMV5?tag=acheiessebagu-20",
+      "imagem": "https://raw.githubusercontent.com/leandrosoaresluz/achei-esse-bagulho/main/images/B0HNL8VMV5.jpg",
+      "data": "2026-12-28"
+    },
+    {
       "nome": "Cobertor de Microfibra Manta Casal Antialérgico Estampado Poá Quentinho",
       "preco": "47,90",
       "preco_original": "90,38",
@@ -11396,6 +11408,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-28T15:01:49.684667",
+  "atualizado": "2026-12-28T18:12:51.422061",
   "_backfill_count": 25
 }
