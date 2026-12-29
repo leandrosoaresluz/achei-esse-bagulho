@@ -1,6 +1,18 @@
 {
   "produtos": [
     {
+      "nome": "Astgn x Basike fone de ouvido sem fio Bluetooth microfone embutido estéreo de redução de ruído ativo",
+      "preco": "162,99",
+      "preco_original": "281,02",
+      "desconto_pct": "42",
+      "nota": "4.9",
+      "avaliacoes": "137",
+      "url": "https://api.acheiessebagulho.com.br/r/553ab09d1c?url=https%3A%2F%2Fs.shopee.com.br%2F5frTa7aT8j&src=site",
+      "url_afiliado": "https://s.shopee.com.br/5frTa7aT8j",
+      "imagem": "https://raw.githubusercontent.com/leandrosoaresluz/achei-esse-bagulho/main/images/prod_553ab09d1c.jpg",
+      "data": "2026-12-29"
+    },
+    {
       "nome": "Kit de Brinquedo Educativo Montessori de Madeira - Formas Geométricas - 3 Jogos",
       "preco": "49,99",
       "preco_original": "70,41",
@@ -11433,6 +11445,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-29T09:01:33.237124",
+  "atualizado": "2026-12-29T12:16:13.536920",
   "_backfill_count": 25
 }
