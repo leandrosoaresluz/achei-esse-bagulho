@@ -4,9 +4,9 @@
       "nome": "Gillette Mach3 Extra Comfort Gel de Barbear contra ao Irritação 198g",
       "preco": "26,99",
       "preco_original": "29,90",
-      "desconto_pct": "10",
+      "desconto_pct": "",
       "nota": "4.6",
-      "avaliacoes": "2699",
+      "avaliacoes": "2,699",
       "url": "https://api.acheiessebagulho.com.br/r/7c12cdd2af?url=https%3A%2F%2Fwww.amazon.com.br%2Fdp%2FB0GGMF2JS3%3Ftag%3Dacheiessebagu-20&src=site",
       "url_afiliado": "https://www.amazon.com.br/dp/B0GGMF2JS3?tag=acheiessebagu-20",
       "imagem": "https://raw.githubusercontent.com/leandrosoaresluz/achei-esse-bagulho/main/images/B0GGMF2JS3.jpg",
@@ -11469,6 +11469,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-29T18:20:44.122277",
+  "atualizado": "2026-12-29T18:20:56.810605",
   "_backfill_count": 25
 }
