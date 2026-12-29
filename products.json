@@ -1,6 +1,18 @@
 {
   "produtos": [
     {
+      "nome": "Jogo de Facas 6 Pecas Aco Inoxidavel Alta Resistencia Kit Faca Colorido Cores Pasteis Utilidades Domesticas Cozinha",
+      "preco": "16,00",
+      "preco_original": "40,00",
+      "desconto_pct": "60",
+      "nota": "4.9",
+      "avaliacoes": "74",
+      "url": "https://api.acheiessebagulho.com.br/r/6733e3761b?url=https%3A%2F%2Fs.shopee.com.br%2FAAJrbxKRh1&src=site",
+      "url_afiliado": "https://s.shopee.com.br/AAJrbxKRh1",
+      "imagem": "https://raw.githubusercontent.com/leandrosoaresluz/achei-esse-bagulho/main/images/prod_6733e3761b.jpg",
+      "data": "2026-12-29"
+    },
+    {
       "nome": "Gillette Mach3 Extra Comfort Gel de Barbear contra ao Irritação 198g",
       "preco": "26,99",
       "preco_original": "29,90",
@@ -11469,6 +11481,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-29T18:20:56.810605",
+  "atualizado": "2026-12-29T20:08:50.020274",
   "_backfill_count": 25
 }
