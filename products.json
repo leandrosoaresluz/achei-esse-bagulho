@@ -1,10 +1,10 @@
 {
   "produtos": [
     {
-      "nome": "Jogo de Facas 6 Pecas Aco Inoxidavel Alta Resistencia Kit Faca Colorido Cores Pasteis Utilidades Domesticas Cozinha",
+      "nome": "Jogo de Facas 6 Pecas Aco Inoxidavel Alta Resistencia Kit Faca Colorid…",
       "preco": "16,00",
       "preco_original": "40,00",
-      "desconto_pct": "60",
+      "desconto_pct": "",
       "nota": "4.9",
       "avaliacoes": "74",
       "url": "https://api.acheiessebagulho.com.br/r/6733e3761b?url=https%3A%2F%2Fs.shopee.com.br%2FAAJrbxKRh1&src=site",
@@ -11481,6 +11481,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-29T20:08:50.020274",
+  "atualizado": "2026-12-29T20:08:59.474123",
   "_backfill_count": 25
 }
