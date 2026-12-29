@@ -1,6 +1,18 @@
 {
   "produtos": [
     {
+      "nome": "Camisa Polo Poliamida Toque Gelado Premium Camiseta Masculina com Gola e Botao Tecido Gelado Elastico Sem Costura",
+      "preco": "49,89",
+      "preco_original": "146,74",
+      "desconto_pct": "66",
+      "nota": "4.9",
+      "avaliacoes": "692",
+      "url": "https://api.acheiessebagulho.com.br/r/5b311ea73c?url=https%3A%2F%2Fs.shopee.com.br%2F5qAtykhzxF&src=site",
+      "url_afiliado": "https://s.shopee.com.br/5qAtykhzxF",
+      "imagem": "https://raw.githubusercontent.com/leandrosoaresluz/achei-esse-bagulho/main/images/prod_5b311ea73c.jpg",
+      "data": "2026-12-29"
+    },
+    {
       "nome": "Astgn x Basike fone de ouvido sem fio Bluetooth microfone embutido est…",
       "preco": "162,99",
       "preco_original": "281,02",
@@ -11445,6 +11457,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-29T12:16:24.474726",
+  "atualizado": "2026-12-29T15:01:54.372109",
   "_backfill_count": 25
 }
