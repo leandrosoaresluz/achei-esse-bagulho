@@ -1,10 +1,10 @@
 {
   "produtos": [
     {
-      "nome": "Astgn x Basike fone de ouvido sem fio Bluetooth microfone embutido estéreo de redução de ruído ativo",
+      "nome": "Astgn x Basike fone de ouvido sem fio Bluetooth microfone embutido est…",
       "preco": "162,99",
       "preco_original": "281,02",
-      "desconto_pct": "42",
+      "desconto_pct": "",
       "nota": "4.9",
       "avaliacoes": "137",
       "url": "https://api.acheiessebagulho.com.br/r/553ab09d1c?url=https%3A%2F%2Fs.shopee.com.br%2F5frTa7aT8j&src=site",
@@ -11445,6 +11445,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-29T12:16:13.536920",
+  "atualizado": "2026-12-29T12:16:24.474726",
   "_backfill_count": 25
 }
