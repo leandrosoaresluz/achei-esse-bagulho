@@ -1,6 +1,18 @@
 {
   "produtos": [
     {
+      "nome": "Adaptador WiFi 6 USB Dual Band Até 1300Mbps 2.4GHz e 5GHz com 2 Antenas Wireless para PC Desktop e Notebook Compatível com Windows – Preto",
+      "preco": "39,90",
+      "preco_original": "",
+      "desconto_pct": "",
+      "nota": "4.6",
+      "avaliacoes": "3990",
+      "url": "https://api.acheiessebagulho.com.br/r/8a094a34e3?url=https%3A%2F%2Fwww.amazon.com.br%2Fdp%2FB0HT1S58QZ%3Ftag%3Dacheiessebagu-20&src=site",
+      "url_afiliado": "https://www.amazon.com.br/dp/B0HT1S58QZ?tag=acheiessebagu-20",
+      "imagem": "https://raw.githubusercontent.com/leandrosoaresluz/achei-esse-bagulho/main/images/B0HT1S58QZ.jpg",
+      "data": "2026-12-30"
+    },
+    {
       "nome": "Abajur de Mesa Retrátil Recarregável LED Branco Frio para Quarto/Escritório/Sala",
       "preco": "45,64",
       "preco_original": "53,69",
@@ -11529,6 +11541,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-30T15:01:08.739732",
+  "atualizado": "2026-12-30T18:21:52.571724",
   "_backfill_count": 25
 }
