@@ -1,6 +1,18 @@
 {
   "produtos": [
     {
+      "nome": "Carregador de carro retrátil com luz LED, carregador de carro rápido 4 em 1 de 120 W para iPhone e Android",
+      "preco": "45,99",
+      "preco_original": "153,30",
+      "desconto_pct": "70",
+      "nota": "4.9",
+      "avaliacoes": "3099",
+      "url": "https://api.acheiessebagulho.com.br/r/42fd8b4fbd?url=https%3A%2F%2Fs.shopee.com.br%2F1D7UqdVVi&src=site",
+      "url_afiliado": "https://s.shopee.com.br/1D7UqdVVi",
+      "imagem": "https://raw.githubusercontent.com/leandrosoaresluz/achei-esse-bagulho/main/images/prod_42fd8b4fbd.jpg",
+      "data": "2026-12-29"
+    },
+    {
       "nome": "Jogo de Facas 6 Pecas Aco Inoxidavel Alta Resistencia Kit Faca Colorid…",
       "preco": "16,00",
       "preco_original": "40,00",
@@ -11481,6 +11493,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-29T20:08:59.474123",
+  "atualizado": "2026-12-29T22:02:28.362317",
   "_backfill_count": 25
 }
