@@ -1,6 +1,18 @@
 {
   "produtos": [
     {
+      "nome": "Kit até 6 Unidades Enchimento 45x45 Almofada de Flocos Macia Antialérgica p/ Sofá Cama Decorativa",
+      "preco": "32,90",
+      "preco_original": "41,12",
+      "desconto_pct": "20",
+      "nota": "4.9",
+      "avaliacoes": "2627",
+      "url": "https://api.acheiessebagulho.com.br/r/33633c084f?url=https%3A%2F%2Fs.shopee.com.br%2F5frUyZ0hnt&src=site",
+      "url_afiliado": "https://s.shopee.com.br/5frUyZ0hnt",
+      "imagem": "https://raw.githubusercontent.com/leandrosoaresluz/achei-esse-bagulho/main/images/prod_33633c084f.jpg",
+      "data": "2026-12-30"
+    },
+    {
       "nome": "Carregador de carro retrátil com luz LED, carregador de carro rápido 4 em 1 de 120 W para iPhone e Android",
       "preco": "45,99",
       "preco_original": "153,30",
@@ -11493,6 +11505,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-29T22:02:28.362317",
+  "atualizado": "2026-12-30T09:00:58.946282",
   "_backfill_count": 25
 }
