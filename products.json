@@ -4,7 +4,7 @@
       "nome": "Principia Kit 2 Protetores solares corporal PS-03 FPS60",
       "preco": "121,59",
       "preco_original": "151,99",
-      "desconto_pct": "20",
+      "desconto_pct": "",
       "nota": "4.9",
       "avaliacoes": "342",
       "url": "https://api.acheiessebagulho.com.br/r/74ea0e8ffd?url=https%3A%2F%2Fs.shopee.com.br%2F8KsGLyXnqf&src=site",
@@ -11517,6 +11517,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-30T12:18:49.480608",
+  "atualizado": "2026-12-30T12:18:59.151471",
   "_backfill_count": 25
 }
