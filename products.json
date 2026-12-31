@@ -1,6 +1,18 @@
 {
   "produtos": [
     {
+      "nome": "Manteiga Capilar Professional Mascara Nutritiva com 6 Manteigas e Efeito Desmaia Fios 500 g",
+      "preco": "62,51",
+      "preco_original": "",
+      "desconto_pct": "",
+      "nota": "5.0",
+      "avaliacoes": "6580",
+      "url": "https://api.acheiessebagulho.com.br/r/81d943ece3?url=https%3A%2F%2Fwww.amazon.com.br%2Fdp%2FB0HTRTQXR1%3Ftag%3Dacheiessebagu-20&src=site",
+      "url_afiliado": "https://www.amazon.com.br/dp/B0HTRTQXR1?tag=acheiessebagu-20",
+      "imagem": "https://raw.githubusercontent.com/leandrosoaresluz/achei-esse-bagulho/main/images/B0HTRTQXR1.jpg",
+      "data": "2026-12-31"
+    },
+    {
       "nome": "Kit 2 Sacos e Caixas Organizadoras 94L Cinza Janela Transparente Anti-Poeira Anti-Mofo para Edredom",
       "preco": "33,51",
       "preco_original": "58,79",
@@ -11590,6 +11602,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-31T15:01:11.662674",
+  "atualizado": "2026-12-31T18:15:35.573470",
   "_backfill_count": 25
 }
