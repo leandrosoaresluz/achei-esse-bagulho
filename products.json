@@ -1,6 +1,18 @@
 {
   "produtos": [
     {
+      "nome": "Panettone Lindt Gotas de Chocolate 400g",
+      "preco": "69,93",
+      "preco_original": "99,90",
+      "desconto_pct": "30",
+      "nota": "4.9",
+      "avaliacoes": "43260",
+      "url": "https://api.acheiessebagulho.com.br/r/ee2ba70f29?url=https%3A%2F%2Fs.shopee.com.br%2FA00WCKD3aI&src=site",
+      "url_afiliado": "https://s.shopee.com.br/A00WCKD3aI",
+      "imagem": "https://raw.githubusercontent.com/leandrosoaresluz/achei-esse-bagulho/main/images/prod_ee2ba70f29.jpg",
+      "data": "2026-12-31"
+    },
+    {
       "nome": "Manteiga Capilar Professional Mascara Nutritiva com 6 Manteigas e Efei…",
       "preco": "62,51",
       "preco_original": "",
@@ -11602,6 +11614,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2026-12-31T18:15:45.545919",
+  "atualizado": "2026-12-31T20:07:56.189473",
   "_backfill_count": 25
 }
