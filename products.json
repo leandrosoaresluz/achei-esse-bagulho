@@ -1,10 +1,10 @@
 {
   "produtos": [
     {
-      "nome": "Monitor De Frequência Cardíaca Para Bebês Uso Doméstico Display De Gravidez Detector De Som Fetal Bebê JSL-T501",
+      "nome": "Monitor De Frequência Cardíaca Para Bebês Uso Doméstico Display De Gra…",
       "preco": "38,28",
       "preco_original": "69,60",
-      "desconto_pct": "45",
+      "desconto_pct": "",
       "nota": "4.8",
       "avaliacoes": "302",
       "url": "https://api.acheiessebagulho.com.br/r/a6637e3700?url=https%3A%2F%2Fs.shopee.com.br%2F4LMAmLbZs3&src=site",
@@ -11650,6 +11650,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2027-01-01T12:11:45.053194",
+  "atualizado": "2027-01-01T12:11:53.235831",
   "_backfill_count": 25
 }
