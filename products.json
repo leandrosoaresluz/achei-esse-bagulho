@@ -1,12 +1,12 @@
 {
   "produtos": [
     {
-      "nome": "Vonixx Kit Glazy 4 em 1 + Anti-Fog 500ml + Toalha Microfibra | Antiembaçante, Película Invisível, Toalha 40x60cm 350GSM, Pronto para Uso, 3 Peças",
+      "nome": "Vonixx Kit Glazy 4 em 1 + Anti-Fog 500ml + Toalha Microfibra | Antiemb…",
       "preco": "74,74",
       "preco_original": "",
       "desconto_pct": "",
       "nota": "5.0",
-      "avaliacoes": "7867",
+      "avaliacoes": "7,867",
       "url": "https://api.acheiessebagulho.com.br/r/59dcbffd28?url=https%3A%2F%2Fwww.amazon.com.br%2Fdp%2FB0HSH489T9%3Ftag%3Dacheiessebagu-20&src=site",
       "url_afiliado": "https://www.amazon.com.br/dp/B0HSH489T9?tag=acheiessebagu-20",
       "imagem": "https://raw.githubusercontent.com/leandrosoaresluz/achei-esse-bagulho/main/images/B0HSH489T9.jpg",
@@ -11674,6 +11674,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2027-01-01T18:15:32.029868",
+  "atualizado": "2027-01-01T18:15:42.992813",
   "_backfill_count": 25
 }
