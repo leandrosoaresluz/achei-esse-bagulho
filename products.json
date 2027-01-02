@@ -4,7 +4,7 @@
       "nome": "Batom Líquido Lip Matte - Latika (ESCOLHA A SUA COR)",
       "preco": "22,90",
       "preco_original": "29,74",
-      "desconto_pct": "23",
+      "desconto_pct": "",
       "nota": "4.9",
       "avaliacoes": "852",
       "url": "https://api.acheiessebagulho.com.br/r/d6283ea34f?url=https%3A%2F%2Fs.shopee.com.br%2F5AvJMm47ja&src=site",
@@ -11722,6 +11722,6 @@
       "data": "2026-08-26"
     }
   ],
-  "atualizado": "2027-01-02T12:12:08.690537",
+  "atualizado": "2027-01-02T12:12:16.422576",
   "_backfill_count": 25
 }
